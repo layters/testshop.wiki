@@ -2,7 +2,7 @@
 The source code is divided in 4 parts for flexibility, readability and just keeping the code organized.
 - [`console`](https://github.com/larteyoh/testshop/tree/main/src/console): contains the code for the neroshop command line interface, also called `neroshop-console`
 - [`core`](https://github.com/larteyoh/testshop/tree/main/src/core): contains the core functionality of neroshop
-- [`daemon`](https://github.com/larteyoh/testshop/tree/main/src/daemon): contains the code for the neroshop daemon executable, also called `neromon` (nero + daemon :D)
+- [`daemon`](https://github.com/larteyoh/testshop/tree/main/src/daemon): contains the code for the neroshop daemon executable, also called `neromon` (nero + daemon 😃 )
 - [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui): contains the code that interfaces with QML, a JavaScript-like language through the Qt C++ library and interacts with the GUI.
 
 The source code can be found in the [`src`](https://github.com/larteyoh/testshop/tree/main/src) folder.
