@@ -7,11 +7,11 @@ The source code is divided in 4 parts for flexibility, readability and just keep
 
 The source code can be found in the [`src`](https://github.com/larteyoh/testshop/tree/main/src) folder.
 
-### snake_case vs camelCase
+### Naming conventions - snake_case vs camelCase
 Only use `snake_case` in the [`core`](https://github.com/larteyoh/testshop/tree/main/src/core) codebase and `camelCase` in the [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui) code.
 Variable names should also be in `snake_case` form though it is not required in the gui portion of the codebase.
 
-### Naming of files
+### Naming conventions - files
 File names should be lowercase and file names containing separate words should be separated using
 an underscore `_`.
 
