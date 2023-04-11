@@ -1,19 +1,22 @@
 # neroshop coding guidelines
 
 ### snake_case vs camelCase
-Only use snake_case in the core codebase and camelCase in the gui code.
-Variable names should also be in snake_case form though it is not required in the gui portion of the codebase.
+Only use `snake_case` in the `core` codebase and `camelCase` in the `gui` code.
+Variable names should also be in `snake_case` form though it is not required in the gui portion of the codebase.
 
 ### naming of files
 File names should be lowercase and file names containing separate words should be separated using
-an underscore (_).
+an underscore `_`.
 
-All cpp files should have a header file, with files containing main functions being the exeception. Headers do not need their own cpp files.
+All `cpp` files should have a header file, with files containing main functions being the exception. Headers do not need their own cpp files.
 
 ### include order and where to place include
+__Note: This won't be enforced though so ignore if you want__
+
 Place the minimum necessary includes into a header file, as anyone else who uses that header will be forced to #include all of them too. In larger projects, this leads towards slower builds, dependency issues, and all sorts of other nastiness.
 Any includes not used in the header file, but used in the source file should be added to the source file instead.
 
+```
 Header files should be included in the particular order:
     1. hpp file corresponding to this cpp file (if applicable)
     1.1. A blank line
@@ -22,12 +25,13 @@ Header files should be included in the particular order:
     3. headers from other components (third party)
     3.1. A blank line
     4. system headers (with C system headers being first and C++ system headers being last)
+```
 
 ## Namespace usages
-- Never use "using namespace std;" as naming conflictions could occur. Use "std::" instead. This applies to all namespaces.
+- Never use `using namespace std;` as naming conflictions could occur. Use `std::` instead. This applies to all namespaces.
 - Namespaces should be lowercase and can have underscore.
 
 ## Reminder
-Files from console, daemon, and gui can all depend on files from core but core must never depend on either of them.
+Files from [`console`](https://github.com/larteyoh/testshop/tree/main/src/console), [`daemon`](https://github.com/larteyoh/testshop/tree/main/src/daemon), and [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui) can all depend on files from core but core must never depend on either of them.
 
-Most importantly, core MUST not depend on Qt as it is intended to be solely used for the user interface.
+Most importantly, [`core`](https://github.com/larteyoh/testshop/tree/main/src/core) MUST not depend on Qt as it is intended to be solely used for the user interface.
