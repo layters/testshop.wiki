@@ -27,4 +27,4 @@ Because neroshop is uncensorable, illegal products such as child pornography can
 - Even if you don't know how to code in C++, you can contribute by building the project and testing it to find any bugs or vulnerabilities within the program and reporting back to us. This can help us improve the code.
 - You can also support the project by donating, but helping us find experienced developers would be even more helpful than donating.
 - If you are a web developer, you can help us [develop](https://github.com/larteyoh/neroshop-site) our [website](https://neroshop.org) and help us host local servers like Gitea, a Monero Node or even a neroshop node on our subdomains. In fact, we are looking for a trusted website admin to look after our website.
-
+- Lastly, you can contribute to this project by sharing ideas and code (in any language) that could help us further improve the quality and functionality of our codebase.
