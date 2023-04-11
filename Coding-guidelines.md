@@ -1,3 +1,11 @@
+### Overview
+The source code is divided in 4 parts, for simplicity.
+- console: contains the code for the neroshop command line interface, also called `neroshop-console`
+- core: contains the core functionality of neroshop
+- daemon: contains the code for the neroshop daemon executable, also called `neromon` (nero + daemon :D)
+- gui: contains the code that interfaces with QML, a JavaScript-like language through the Qt C++ library and interacts with the GUI.
+The source code can be found in the [`src`]() folder.
+
 ### snake_case vs camelCase
 Only use `snake_case` in the [`core`](https://github.com/larteyoh/testshop/tree/main/src/core) codebase and `camelCase` in the [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui) code.
 Variable names should also be in `snake_case` form though it is not required in the gui portion of the codebase.
