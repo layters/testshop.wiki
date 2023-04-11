@@ -8,7 +8,7 @@ The source code is divided in 4 parts for flexibility, readability and just keep
 The source code can be found in the [`src`](https://github.com/larteyoh/testshop/tree/main/src) folder.
 
 ### Naming conventions - snake_case vs camelCase
-Only use `snake_case` in the [`core`](https://github.com/larteyoh/testshop/tree/main/src/core) codebase and `camelCase` in the [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui) code.
+You may use `snake_case` any where in the code but `camelCase` is only allowed in the [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui) and [`qml`](https://github.com/larteyoh/testshop/tree/main/qml) code.
 Variable names should also be in `snake_case` form though it is not required in the gui portion of the codebase.
 
 ### Naming conventions - files
