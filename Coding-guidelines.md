@@ -1,5 +1,5 @@
 ### Overview
-The source code is divided in 4 parts, for simplicity.
+The source code is divided in 4 parts, for flexibility, readability and just keeping the code organized.
 - console: contains the code for the neroshop command line interface, also called `neroshop-console`
 - core: contains the core functionality of neroshop
 - daemon: contains the code for the neroshop daemon executable, also called `neromon` (nero + daemon :D)
