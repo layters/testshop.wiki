@@ -39,6 +39,6 @@ _Header files should be included in the particular order (__This won't be enforc
 - Namespaces should be lowercase and can have underscore.
 
 ## Reminder
-Files from [`console`](https://github.com/larteyoh/testshop/tree/main/src/console), [`daemon`](https://github.com/larteyoh/testshop/tree/main/src/daemon), and [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui) can all depend on files from core but core must never depend on either of them.
+Files from [`console`](https://github.com/larteyoh/testshop/tree/main/src/console), [`daemon`](https://github.com/larteyoh/testshop/tree/main/src/daemon), and [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui) can all depend on files from core but `core` must never depend on either of them.
 
 Most importantly, [`core`](https://github.com/larteyoh/testshop/tree/main/src/core) MUST not depend on Qt as it is intended to be solely used for the user interface.
