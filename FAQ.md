@@ -1,5 +1,5 @@
 ### What is neroshop
-Neroshop is an experiment that aims to create a fully and truly decentralized peer-to-peer marketplace where the base cryptocurrency(cies) used for transactions are `private by default`, meaning fungible and untraceable. Peers in the network can list products and services that they wish to sell and buyers can purchase from a listing using a built-in multisignature wallet escrow feature. What makes neroshop decentralized is that there are no central points of failure and each node in the network stores a copy of the database.
+Neroshop is an experiment that aims to develop a fully and truly decentralized peer-to-peer marketplace where the base cryptocurrency(cies) used for transactions are `private by default`, meaning fungible and untraceable. Peers in the network can list products and services that they wish to sell and buyers can purchase from a listing using a built-in multisignature wallet escrow feature. What makes neroshop decentralized is that there are no central points of failure and each node in the network stores a copy of the database.
 
 ### How is neroshop different from Bisq?
 Bisq is a `decentralized exchange` for trading between cryptocurrencies and fiats while Neroshop is a `decentralized marketplace` for buying and selling either goods or services using the [`Monero`](https://www.getmonero.org/) cryptocurrency.
@@ -22,3 +22,9 @@ We are looking to support other cryptocurrencies, specifically cryptocurrencies 
 
 ### How will neroshop deal with illegal products such as child pornography?
 Because neroshop is uncensorable, illegal products such as child pornography cannot be censored. In order to combat this issue, neroshop disables illegal products by default. This can only be turned on manually but not from within the GUI application itself.
+
+### How can I contribute to neroshop if I don't know C or C++?
+- Even if you don't know how to code in C++, you can contribute by building the project and testing it to find any bugs or vulnerabilities within the program and reporting back to us. This can help us improve the code.
+- You can also support the project by donating, but helping us find experienced developers would be even more helpful than donating.
+- If you are a web developer, you can help us [develop](https://github.com/larteyoh/neroshop-site) our [website](https://neroshop.org) and help us host local servers like Gitea, a Monero Node or even a neroshop node on our subdomains. In fact, we are looking for a trusted website admin to look after our website.
+
