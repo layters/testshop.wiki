@@ -7,4 +7,4 @@ Former
 
 Outside contributors
 --------------
-- yuurio147
+- yuriio147
