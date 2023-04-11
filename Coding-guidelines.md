@@ -9,13 +9,12 @@ an underscore `_`.
 All `cpp` files should have a header file, with files containing main functions being the exception. Headers do not need their own cpp files.
 
 ### Include order and placement
-__Note: This won't be enforced though so ignore if you want__
 
 Place the minimum necessary includes into a header file, as anyone else who uses that header will be forced to `#include` all of them too. In larger projects, this leads towards slower builds, dependency issues, and all sorts of other nastiness.
 
 Any includes not used in the header file, but used in the source file should be added to the source file instead.
 
-_Header files should be included in the particular order:_
+_Header files should be included in the particular order (__This won't be enforced though so ignore if you want__):_
 ```
     1. hpp file corresponding to this cpp file (if applicable)
     1.1. A blank line
