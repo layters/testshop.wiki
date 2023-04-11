@@ -4,3 +4,7 @@ Current
 
 Former
 --------------
+
+Outside contributors
+--------------
+- yuurio147
