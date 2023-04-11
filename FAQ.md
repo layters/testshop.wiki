@@ -13,7 +13,7 @@ Neroshop will support 3 types of payment options:
 - `Multisig`: 2 of 2 multisignature wallet escrow that involves only the buyer and seller. Both parties will receive  unique private keys that they can use to sign a transaction. Funds are gone forever if both buyer and seller do not come to an agreement on a transaction. The neroshop team will not be held responsible for any losses.
 - `Finalize`: This payment method allows a buyer to send a payment directly to the seller's wallet address. This method of payment is not recommended unless the seller can be trusted.
 
-### What are the fundamentals and basic principals of this project?
+### What are the fundamentals and basic principals behind this project?
 The basic principals that we follow for this project are: privacy-first, free market principals, and easy-of-use.
 
 ### Will neroshop support other cryptocurrencies besides Monero?
@@ -28,3 +28,10 @@ Because neroshop is uncensorable, illegal products such as child pornography can
 - You can also support the project by donating, but helping us find experienced developers would be even more helpful than donating.
 - If you are a web developer, you can help us [develop](https://github.com/larteyoh/neroshop-site) our [website](https://neroshop.org) and help us host local servers like Gitea, a Monero Node or even a neroshop node on our subdomains. In fact, we are looking for a trusted website admin to look after our website.
 - Lastly, you can contribute to this project by sharing ideas and code (in any language) that could help us further improve the quality and functionality of our codebase.
+
+### How will my privacy be protected when using neroshop?
+The goal is to enable Tor or i2p for routing your internet traffic by default so that your IP address will not be exposed to prying eyes. Also, no account credentials are stored or recorded so that means you hold the keys to your account, and definitely not the neroshop team.
+
+### How are neroshop users identified in the network?
+Users are identified by their monero address and optional display name (if they choose to create one)
+
