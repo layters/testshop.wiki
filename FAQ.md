@@ -2,10 +2,10 @@
 Neroshop is an experiment that aims to create a fully and truly decentralized peer-to-peer marketplace where the base cryptocurrency(cies) used for transactions are `private by default`, meaning fungible and untraceable. Peers in the network can list products and services that they wish to sell and buyers can purchase from a listing using a built-in multisignature wallet escrow feature. What makes neroshop decentralized is that there are no central points of failure and each node in the network stores a copy of the database.
 
 ### How is neroshop different from Bisq?
-Bisq is a `decentralized exchange` for trading between cryptocurrencies and fiats while Neroshop is a `decentralized marketplace` for buying and selling either goods or services using the Monero cryptocurrency.
+Bisq is a `decentralized exchange` for trading between cryptocurrencies and fiats while Neroshop is a `decentralized marketplace` for buying and selling either goods or services using the [`Monero`](https://www.getmonero.org/) cryptocurrency.
 
 ### What makes neroshop different from other decentralized marketplaces such as OpenBazaar?
-Neroshop is uncensorable and aims to be a marketplace where both illegal and non-illegal products can be listed. This is what makes it true free market and why it often attracts DNM (dark market) users who seek refuge from Darknet marketplaces that have either shutdown, exit-scammed or been taken down by government entities to the platform.
+Neroshop is uncensorable and aims to be a marketplace where both illegal and non-illegal products can be listed. This is what makes it a true free market and why it often attracts DNM (dark net market) users who seek refuge from DNMs that have either shutdown, exit-scammed or been taken down by government entities to the platform.
 
 ### What payment options are supported?
 Neroshop will support 3 types of payment options:
@@ -14,7 +14,7 @@ Neroshop will support 3 types of payment options:
 - `Finalize`: This payment method allows a buyer to send a payment directly to the seller's wallet address. This method of payment is not recommended unless the seller can be trusted.
 
 ### What are the fundamentals and basic principals of this project?
-The basic principals that we follow for this project are: privacy-first, freedom/free market, and easy-of-use.
+The basic principals that we follow for this project are: privacy-first, free market principals, and easy-of-use.
 
 ### Will neroshop support other cryptocurrencies besides Monero?
 We are looking to support other cryptocurrencies, specifically cryptocurrencies that are proven to be `private by default`. Other cryptocurrencies the creator of this project has considered are Wownero and PirateChain.
