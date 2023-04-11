@@ -15,7 +15,7 @@ Variable names should also be in `snake_case` form though it is not required in 
 File names should be lowercase and file names containing separate words should be separated using
 an underscore `_`.
 
-All `cpp` files should have a header file, with files containing a `main` function being the exception. Headers do not need their own cpp files.
+All `cpp` files should have a header file, with files containing a `main` function being the exception to the rule. Headers do not need their own cpp files.
 
 ### Include order and placement
 
