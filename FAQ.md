@@ -17,7 +17,7 @@ Neroshop will support 3 types of payment options:
 The basic principals that we follow for this project are: privacy-first, free market principals, and easy-of-use.
 
 ### Will neroshop support other cryptocurrencies besides Monero?
-We are looking to support other cryptocurrencies, specifically cryptocurrencies that are proven to be `private by default`. Other cryptocurrencies the creator of this project has considered are Wownero and PirateChain.
+We are looking to support other cryptocurrencies, specifically cryptocurrencies that are proven to be `private by default`. Other cryptocurrencies that the creator of this project has considered supporting are [`Wownero`](https://wownero.org/) and `PirateChain`.
 
 
 ### How will neroshop deal with illegal products such as child pornography?
