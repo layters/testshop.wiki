@@ -6,12 +6,12 @@ The neroshop code base is divided into 4 parts for flexibility, readability and 
 - [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui): contains the code that interfaces with QML, a JavaScript-like language through the Qt C++ library and interacts with the GUI.
 
 The `core` directory is also divided into sections:
-- [`crypto/`](): contains cryptocurrency algorithms such as SHA-256 hash functions and public-key encryption algorithms like RSA.
-- [`database/`](): contains code for specific databases such as sqlite3 or lmdb
-- [`network/`](): contains code for privacy networks such as Tor and i2p.
-- [`price/`](): contains APIs from several cryptocurrency price aggregators and cryptocurrency exchanges used for fetching currency prices.
-- [`protocol/`](): contains code for certain types of protocols
-- [`util/`](): contains helper and utility code
+- [`crypto`](https://github.com/larteyoh/testshop/tree/main/src/core/crypto): contains cryptocurrency algorithms such as SHA-256 hash functions and public-key encryption algorithms like RSA.
+- [`database`](https://github.com/larteyoh/testshop/tree/main/src/core/database): contains code for specific databases such as sqlite3 or lmdb
+- [`network`](https://github.com/larteyoh/testshop/tree/main/src/core/network): contains code for privacy networks such as Tor and i2p.
+- [`price`](https://github.com/larteyoh/testshop/tree/main/src/core/price): contains APIs from several cryptocurrency price aggregators and cryptocurrency exchanges used for fetching currency prices.
+- [`protocol`](https://github.com/larteyoh/testshop/tree/main/src/core/protocol): contains code for certain types of protocols
+- [`util`](https://github.com/larteyoh/testshop/tree/main/src/util): contains helper and utility code
 
 The entire source code can be found in the [`src/`](https://github.com/larteyoh/testshop/tree/main/src) folder.
 
@@ -47,6 +47,6 @@ _Header files should be included in the particular order (__This won't be enforc
 - Namespaces should be lowercase and can have underscore.
 
 ## Reminder
-Files from [`console`](https://github.com/larteyoh/testshop/tree/main/src/console), [`daemon`](https://github.com/larteyoh/testshop/tree/main/src/daemon), and [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui) can all depend on files from core but `core` must never depend on either of them.
+Files from `console`, `daemon`, and `gui` can all depend on files from core but `core` must never depend on either of them.
 
-Most importantly, [`core`](https://github.com/larteyoh/testshop/tree/main/src/core) MUST not depend on Qt as it is intended to be solely used for the user interface.
+Most importantly, `core` MUST not depend on Qt as it is intended to be solely used for the user interface.
