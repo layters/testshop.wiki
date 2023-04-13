@@ -1,11 +1,19 @@
 ### Overview
 The neroshop code base is divided into 4 parts for flexibility, readability and just keeping the code organized.
-- [`console`](https://github.com/larteyoh/testshop/tree/main/src/console): contains the code for the neroshop command line interface, also called `neroshop-console`
+- [`console`](https://github.com/larteyoh/testshop/tree/main/src/console): contains the code for the neroshop command line interface, also known as `neroshop-console`
 - [`core`](https://github.com/larteyoh/testshop/tree/main/src/core): contains the core functionality of neroshop
-- [`daemon`](https://github.com/larteyoh/testshop/tree/main/src/daemon): contains the code for the neroshop daemon executable, also called `neromon` (nero + daemon 😃 )
+- [`daemon`](https://github.com/larteyoh/testshop/tree/main/src/daemon): contains the code for the neroshop daemon executable, also known as `neromon` (nero + daemon 😃 )
 - [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui): contains the code that interfaces with QML, a JavaScript-like language through the Qt C++ library and interacts with the GUI.
 
-The source code can be found in the [`src`](https://github.com/larteyoh/testshop/tree/main/src) folder.
+The `core` directory is also divided into sections:
+- [`crypto/`](): contains cryptocurrency algorithms such as SHA-256 hash functions and public-key encryption algorithms like RSA.
+- [`database/`](): contains code for specific databases such as sqlite3 or lmdb
+- [`network/`](): contains code for privacy networks such as Tor and i2p.
+- [`price/`](): contains APIs from several cryptocurrency price aggregators and cryptocurrency exchanges used for fetching currency prices.
+- [`protocol/`](): contains code for certain types of protocols
+- [`util/`](): contains helper and utility code
+
+The entire source code can be found in the [`src/`](https://github.com/larteyoh/testshop/tree/main/src) folder.
 
 ### Naming conventions - snake_case vs camelCase
 You may use `snake_case` any where in the code but `camelCase` is only allowed in the [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui) and [`qml`](https://github.com/larteyoh/testshop/tree/main/qml) code.
