@@ -26,12 +26,15 @@ Because neroshop is uncensorable, illegal products such as child pornography can
 ### How can I contribute to neroshop if I don't know C or C++?
 - Even if you don't know how to code in C++, you can contribute by building the project and testing it to find any bugs or vulnerabilities within the program and reporting back to us. This can help us improve the code.
 - You can also support the project by donating, but sharing this project with others or helping us find experienced developers would be even more helpful than donating.
-- If you are a web developer, you can help us [develop](https://github.com/larteyoh/neroshop-site) our [website](https://neroshop.org) and help us host local servers like Gitea, a Monero Node or even a neroshop node on our subdomains. In fact, we are looking for a trusted website admin to look after our website.
+- If you are a web developer, you can help us [develop](https://github.com/larteyoh/neroshop-site) our [website](https://neroshop.org) and help us host local servers like Gitea, a Monero node or even a neroshop node on our subdomains. In fact, we are looking for a trusted website admin to look after our website.
 - Lastly, you can contribute to this project by sharing ideas and code (in any language) that could help us further improve the quality and functionality of our codebase.
 
 ### How will my privacy be protected when using neroshop?
-The goal is to enable Tor or i2p for routing your internet traffic by default so that your IP address will not be exposed to prying eyes. Also, no account credentials are stored or recorded so that means you hold the keys to your account, and definitely not the neroshop team.
+The goal is to enable Tor or i2p for routing your internet traffic by default so that your IP address will not be exposed to prying eyes. Also, no account credentials are stored or recorded so that means you hold the keys to your account, and definitely not the neroshop team. Messages will also encrypted using user's RSA or PGP public keys and must be decrypted using the corresponding private keys.
 
 ### How are neroshop users identified in the network?
 Users are identified by their monero address and optional display name (if they choose to create one)
+
+### Will neroshop have an internal messaging feature?
+We still haven't come to a conclusion on that or its still being worked on, but for now, we will allow sellers to post their contact information, links to their matrix or other social media so that users on the platform will be able to contact them.
 
