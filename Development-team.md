@@ -1,6 +1,6 @@
 Current
 --------------
-- larteyoh
+- [larteyoh](https://github.com/larteyoh)
 
 Former
 --------------
