@@ -3,7 +3,7 @@ The neroshop code base is divided into 4 parts for flexibility, readability and 
 - [`console`](https://github.com/larteyoh/testshop/tree/main/src/console): contains the code for the neroshop command line interface, also known as `neroshop-console`
 - [`core`](https://github.com/larteyoh/testshop/tree/main/src/core): contains the core functionality of neroshop
 - [`daemon`](https://github.com/larteyoh/testshop/tree/main/src/daemon): contains the code for the neroshop daemon executable, also known as `neromon` (nero + daemon 😃 )
-- [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui): contains the code that interfaces with [`QML`](https://github.com/larteyoh/testshop/tree/main/qml), a JavaScript-like language through the Qt C++ library and interacts with the GUI.
+- [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui): contains the code that interfaces with [`QML`](https://github.com/larteyoh/testshop/tree/main/qml), a JavaScript-like language through the `Qt` C++ library and interacts with the GUI.
 
 The `core` directory is also divided into sections:
 - [`crypto`](https://github.com/larteyoh/testshop/tree/main/src/core/crypto): contains cryptocurrency algorithms such as SHA-256 hash functions and public-key encryption algorithms like RSA.
@@ -56,4 +56,4 @@ an underscore `_`.
 ## Reminder
 Files from `console`, `daemon`, and `gui` can all depend on files from `core` but `core` must never depend on either of them.
 
-Most importantly, `core` MUST not depend on Qt as it is intended to be solely used for the user interface and the GUI library can be replaced at anytime.
+Most importantly, `core` MUST NOT depend on `Qt` as it is intended to be solely used for the user interface and the GUI library can be replaced at anytime.
