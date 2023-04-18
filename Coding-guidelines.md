@@ -32,6 +32,8 @@ Place the minimum necessary includes into a header file, as anyone else who uses
 
 Any includes not used in the header file, but used in the source file should be added to the source file instead.
 
+Use forward declaration when necessary.
+
 _Header files should be included in the particular order (__This won't be enforced though so ignore if you want__):_
 ```
     1. hpp file corresponding to this cpp file (if applicable)
@@ -45,9 +47,13 @@ _Header files should be included in the particular order (__This won't be enforc
 
 ## Namespace usages
 - Never use `using namespace std;` as naming conflictions could occur. Use `std::` instead. This applies to all namespaces.
-- Namespaces should be lowercase and can have underscore.
+- Namespaces must be `lowercase` and namespaces containing separate words should be separated using
+an underscore `_`.
+
+## Indentation
+`4` spaces for each line of code. No tabs allowed.
 
 ## Reminder
-Files from `console`, `daemon`, and `gui` can all depend on files from core but `core` must never depend on either of them.
+Files from `console`, `daemon`, and `gui` can all depend on files from `core` but `core` must never depend on either of them.
 
-Most importantly, `core` MUST not depend on Qt as it is intended to be solely used for the user interface.
+Most importantly, `core` MUST not depend on Qt as it is intended to be solely used for the user interface and the GUI library can be replaced at anytime.
