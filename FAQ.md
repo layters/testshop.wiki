@@ -9,7 +9,7 @@ Neroshop is uncensorable and aims to be a marketplace where both illegal and non
 
 ### What payment options are supported?
 Neroshop will support 3 types of payment options:
-- `Escrow`: 2 of 3 multisignature wallet escrow that involves a third party which is likely to be a neroshop core team member. Transactions can be disputed if both buyer and seller do not come to an agreement (for a fee of 0.5% of order total).
+- `Escrow`: 2 of 3 multisignature wallet escrow that involves a third party which is likely to be a neroshop core team member. Transactions can be disputed if both buyer and seller do not come to an agreement (this option requires a fee of 0.5% of order total).
 - `Multisig`: 2 of 2 multisignature wallet escrow that involves only the buyer and seller. Both parties will receive  unique private keys that they can use to sign a transaction. Funds are gone forever if both buyer and seller do not come to an agreement on a transaction. The neroshop team will not be held responsible for any losses.
 - `Finalize`: This payment method allows a buyer to send a payment directly to the seller's wallet address. This method of payment is not recommended unless the seller can be trusted.
 
