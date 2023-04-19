@@ -21,7 +21,7 @@ We are looking to support other cryptocurrencies, specifically cryptocurrencies 
 
 
 ### How will neroshop deal with illegal products such as child pornography?
-Because neroshop is uncensorable, illegal products such as child pornography cannot be censored. In order to combat this issue, neroshop disables illegal products by default. This can only be turned on manually but not from within the GUI application itself.
+Because neroshop is uncensorable, illegal products such as child pornography cannot be censored. In order to combat this issue, neroshop disables illegal products by default. This can only be turned on manually but not from within the GUI application itself. Though this is an ineffective in preventing CP from being listed, it is better than nothing.
 
 ### How can I contribute to neroshop if I don't know C or C++?
 - Even if you don't know how to code in C++, you can contribute by building the project and testing it to find any bugs or vulnerabilities within the program and reporting back to us. This can help us improve the code.
