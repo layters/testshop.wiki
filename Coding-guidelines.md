@@ -11,7 +11,7 @@ The `core` directory is also divided into sections:
 - [`network`](https://github.com/larteyoh/testshop/tree/main/src/core/network): contains code for privacy networks such as Tor and i2p.
 - [`price`](https://github.com/larteyoh/testshop/tree/main/src/core/price): contains APIs from several cryptocurrency price aggregators and cryptocurrency exchanges used for fetching currency prices.
 - [`protocol`](https://github.com/larteyoh/testshop/tree/main/src/core/protocol): contains code for certain types of protocols
-- [`util`](https://github.com/larteyoh/testshop/tree/main/src/core/util): contains helper and utility code
+- [`util`]() or [`tools`](https://github.com/larteyoh/testshop/tree/main/src/core/util): contains helper and utility code
 
 The entire source code can be found in the [`src/`](https://github.com/larteyoh/testshop/tree/main/src) folder.
 
