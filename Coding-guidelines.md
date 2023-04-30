@@ -6,6 +6,7 @@ The neroshop code base is divided into 4 parts for flexibility, readability and 
 - [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui): contains the code that interfaces with [`QML`](https://github.com/larteyoh/testshop/tree/main/qml), a JavaScript-like language through the `Qt` C++ library and interacts with the GUI.
 
 The `core` directory is also divided into sections:
+- [`.`](https://github.com/larteyoh/testshop/tree/main/src/core/): the root directory which contains ecommerce-related code that have to do with products, listings, orders, etc.
 - [`crypto`](https://github.com/larteyoh/testshop/tree/main/src/core/crypto): contains cryptocurrency algorithms such as SHA-256 hash functions and public-key encryption algorithms like RSA.
 - [`database`](https://github.com/larteyoh/testshop/tree/main/src/core/database): contains code for specific databases such as sqlite3 or lmdb
 - [`network`](https://github.com/larteyoh/testshop/tree/main/src/core/network): contains code for privacy networks such as Tor and i2p.
