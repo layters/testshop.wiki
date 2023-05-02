@@ -16,4 +16,4 @@ Wallet files (`.keys`) are generated during the registration process so it is ve
 Additionally, upon registration, users can set an optional display name if they prefer to. The display name will be associated with the user's monero address (ID) and also stored in the DHT. A display name helps to make neroshop more user-friendly in my opinion.
 
 ### Avatars
-Users can also upload their own avatars. Supported image formats include `png`, `jpeg`, `bmp`, `gif`, and `tiff`. Images cannot exceed 256 KB (kilobytes) in size.
+Users can also upload their own avatars. Supported image formats include `png`, `jpeg`, `bmp`, `gif`, and `tiff`. Images cannot exceed `256` KB (kilobytes) in size.
