@@ -61,6 +61,7 @@ For now carts can be stored in encrypted form within the DHT and also stored loc
 While the shopping cart is a multi-vendor cart, it is generally recommended to place separate orders requests for products sold by different sellers.
 
 ### Orders
+Sellers will be notified the moment a user places an order request. Orders can be paid in `Monero`. There are three payment options paying customers can choose from: `Escrow`, `Multisig`, and `Finalize`. More information on the payment options can be found [here](https://github.com/larteyoh/testshop/issues/10). Also, there are two different delivery methods: `Delivery`, for regular shipping and `Pickup` which is ideal for when a Seller is located in the same area as the customer. Sensative information such as shipping addresses will be encrypted using the seller's RSA or PGP public key which can be retrieved from the DHT and must be decrypted by the seller using their private key.
 
 ### Favorites (wishlists)
 Users can "favorite" an item or service that they like or just want to save for later. Just like with cart data, wishlist data will be stored locally on the user's device, but can be exported and imported in case the user switches to a different system or device.
