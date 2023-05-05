@@ -72,3 +72,68 @@ Only products purchased by users can be reviewed by those users. Products can be
 
 ### Seller ratings
 Sellers can also receive ratings from users that have previously made purchases from them. Sellers can be given a score rating ranging from 0 to 1, with 0 being a negative rating and 1 being a positive rating. This type of rating system may be strict but it does encourage sellers to not scam or deceive their customers or else their rating will go down very quickly.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Examples
+----------
+A serialized product would look something like this:
+```
+{
+    "attributes": [
+        {
+            "color": "yellow",
+            "product_code": "00045496882303",
+            "size": "lite",
+            "weight": 0.61
+        },
+        {
+            "color": "gray",
+            "product_code": "00045496882280",
+            "size": "lite",
+            "weight": 0.61
+        },
+        {
+            "color": "turquoise",
+            "product_code": "00045496882266",
+            "size": "lite",
+            "weight": 0.61
+        },
+        {
+            "color": "coral",
+            "product_code": "00045496882662",
+            "size": "lite",
+            "weight": 0.61
+        },
+        {
+            "color": "blue",
+            "product_code": "00045496882716",
+            "size": "lite",
+            "weight": 0.61
+        }
+    ],
+    "category_id": 0,
+    "code": "my_product_code",
+    "description": "A really fun gaming system",
+    "id": "my_product_uuid",
+    "name": "Nintendo Switch Lite",
+    "tags": [
+        "video games",
+        "nintendo",
+        "switch lite"
+    ]
+}
+```
