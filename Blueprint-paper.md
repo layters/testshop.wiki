@@ -8,7 +8,7 @@ The second executable is the `rpc_daemon` which is solely used for processing JS
 
 Accounts
 --------
-Due to the decentralized nature of the neroshop application, account credentials such as passwords are neither used nor stored in any database. Instead, `Monero` addresses are stored in the DHT and are used as an identifier for each user. Your Monero private keys are never stored of course, so that means it is the responsibility of the user to ensure that their private keys are kept in a safe and secure place where it can be easily accessed whenever required. 
+Due to the decentralized nature of the neroshop application, account credentials such as passwords are neither used nor stored in any database. Instead, `Monero` addresses are stored in the DHT and are used as an identifier for each user. Your Monero private keys are never stored of course, so that means it is the responsibility of the user to ensure that their private keys are kept in a safe and secure place where it can be easily accessed whenever it is required to login. 
 
 Wallet files (`.keys`) are generated during the registration process so it is very important that you set a strong password to prevent any entity with access to your computer from stealing your funds.
 
@@ -20,18 +20,52 @@ Users can also upload their own avatars. Supported image formats include `png`, 
 
 Marketplace
 --------
-Neroshop is a multi-vendor marketplace where users (or vendors) can list their own products
+Neroshop is a multi-vendor marketplace where all users can list their own products and set their properties and attributes. There are an abundance of options to apply to your listing so you'll almost never have a problem with finding an attribute that your product needs to have set.
 
 ### Products
+Products must be and will be automatically registered upon listing. Just like with Amazon, sellers can list the same registered products that have the same exact ID to avoid the unnecessary registration of duplicate products. All listings will be separate from registered products and each listing will remain unique for each seller.
+
+Products can have several properties as listed below:
+```
+- id or uuid
+- name
+- description
+- attributes:
+    color
+    size
+    weight
+    material
+    dimensions
+    brand
+    model
+    manufacturer
+    country_of_origin
+    warranty_information
+    product_code
+    style
+    gender
+    age_range
+    energy_efficiency_rating
+    safety_features
+    quantity_per_package
+    release_date
+- category / subcategory
+- tags (optional)
+```
 
 ### Listings
 
 ### Carts
+For now carts can be stored in encrypted form within the DHT and also stored locally in an sqlite3 database file, but very soon carts will only be able to be stored locally for privacy reasons and for the sake of the performance and scalability of the DHT. Cart data can be exported and imported so that whenever run neroshop on a different system or device, you'll still have access to your cart data.
 
 ### Orders
 
+### Favorites (wishlists)
+Users can "favorite" an item or service that they like or just want to save for later. Just like with cart data, wishlist data will be stored locally on the user's device, but can be exported and imported in case the user switches to a different system or device.
+
+
 ## Rating system
-Users can rate products that they have purchased or rate sellers whom they have purchased from. All ratings will be automatically signed with a user's private keys which will generate a signature that will be checked periodically to verify the legitimacy of the rating and to ensure that the signature belongs to the user running the app.
+Users can rate products that they have purchased or rate sellers whom they have purchased from. Both product and seller ratings will be automatically signed with a user's private keys which will generate a one-time signature that will be checked periodically to verify the legitimacy of the rating and to ensure that the signature belongs to the user running the app.
 
 ### Product ratings
 Only products purchased by users can be reviewed by those users. Products can be given a star rating ranging from 1 to 5 stars (from worse to excellent).
