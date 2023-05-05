@@ -14,6 +14,8 @@ The `core` directory is also divided into sections:
 - [`protocol`](https://github.com/larteyoh/testshop/tree/main/src/core/protocol): contains code for certain types of protocols
 - [`tools`](https://github.com/larteyoh/testshop/tree/main/src/core/util): contains helper and utility code
 
+~~- [`wallet`](): contains the different types of blockchain wallets supported by neroshop~~
+
 The entire source code can be found in the [`src/`](https://github.com/larteyoh/testshop/tree/main/src) folder and the code for the user interface can be found in the [`qml/`](https://github.com/larteyoh/testshop/tree/main/qml) folder.
 
 ## Naming conventions
