@@ -5,7 +5,7 @@ Neroshop is an experiment that aims to develop a fully and truly decentralized p
 Bisq is a `decentralized exchange` for trading between cryptocurrencies and fiats while Neroshop is a `decentralized marketplace` for buying and selling either goods or services using the [`Monero`](https://www.getmonero.org/) cryptocurrency.
 
 ### What makes neroshop different from other decentralized marketplaces such as OpenBazaar?
-Neroshop is uncensorable and aims to be a marketplace where both illegal and non-illegal products can be listed. This is what makes it a true free market and why it often attracts DNM (dark net market) users who seek refuge from DNMs that have either shutdown, exit-scammed or been taken down by government entities to the platform.
+Neroshop is uncensorable and aims to be a marketplace where both "illegal" and non-illegal products can be listed. This is what makes it a true free market and why it often attracts DNM (dark net market) users who seek refuge from DNMs that have either shutdown, exit-scammed or been taken down by government entities to the platform.
 
 ### What payment options are supported?
 Neroshop will support 3 types of payment options:
@@ -14,10 +14,10 @@ Neroshop will support 3 types of payment options:
 - `Finalize`: This payment method allows a buyer to send a payment directly to the seller's wallet address. This method of payment is not recommended unless the seller can be trusted.
 
 ### What are the fundamentals and basic principals behind this project?
-The basic principals that we follow for this project are: privacy-first, free market principals, and easy-of-use.
+The basic principals that we follow for this project are: privacy-first, free market principals, and finally, easy-of-use.
 
 ### Will neroshop support other cryptocurrencies besides Monero?
-We are looking to support other cryptocurrencies, specifically cryptocurrencies that are proven to be `private by default`. Other cryptocurrencies that the creator of this project has considered supporting are [`Wownero`](https://wownero.org/) and `PirateChain`.
+We are looking to support other cryptocurrencies, specifically cryptocurrencies that are proven to be `private by default`. Other cryptocurrencies that the creator of this project has considered supporting are [`Wownero`](https://wownero.org/) and `PirateChain`. I am willing to support Bitcoin as well, but only on the condition that developers work with me on the project.
 
 
 ### How will neroshop deal with illegal products such as child pornography?
