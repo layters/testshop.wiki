@@ -12,9 +12,9 @@ The `core` directory is also divided into sections:
 - [`network`](https://github.com/larteyoh/testshop/tree/main/src/core/network): contains code for privacy networks such as Tor and i2p.
 - [`price`](https://github.com/larteyoh/testshop/tree/main/src/core/price): contains APIs from several cryptocurrency price aggregators and cryptocurrency exchanges used for fetching currency prices.
 - [`protocol`](https://github.com/larteyoh/testshop/tree/main/src/core/protocol): contains code for certain types of protocols
-- [`tools`](https://github.com/larteyoh/testshop/tree/main/src/core/util): contains helper and utility code
+- [`tools`](https://github.com/larteyoh/testshop/tree/main/src/core/tools): contains helper and utility code
 
-~~- [`wallet`](): contains the different kinds of blockchain wallets supported by neroshop~~
+~~- [`wallet`](https://github.com/larteyoh/testshop/tree/main/src/core/wallet): contains the different kinds of blockchain wallets supported by neroshop~~
 
 The entire source code can be found in the [`src/`](https://github.com/larteyoh/testshop/tree/main/src) folder and the code for the user interface can be found in the [`qml/`](https://github.com/larteyoh/testshop/tree/main/qml) folder.
 
