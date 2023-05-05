@@ -19,8 +19,8 @@ Additionally, upon registration, users can set an optional display name if they 
 Users can also upload their own avatars. Supported image formats include `png`, `jpeg`, `bmp`, `gif`, and `svg`. Images cannot exceed `256` KB (kilobytes) in size.
 
 Marketplace
---------
-Neroshop is a multi-vendor marketplace where all users can list their own products and set their properties and attributes. There are an abundance of options to apply to your listing so you'll almost never have a problem with finding an attribute that your product needs to have set.
+-----------
+Neroshop is a multi-vendor marketplace where all users can list their own products and set their properties and attributes. There are an abundance of options you can apply to your product listing so you'll almost never have a problem with finding an attribute that your product needs to have set.
 
 ### Products
 Products must be and will be automatically registered upon listing. Just like with Amazon, sellers can list the same registered products that have the same exact ID to avoid the unnecessary registration of duplicate products. All listings will be separate from registered products and each listing will remain unique for each seller.
@@ -57,6 +57,8 @@ Products can have several properties as listed below:
 
 ### Carts
 For now carts can be stored in encrypted form within the DHT and also stored locally in an sqlite3 database file, but very soon carts will only be able to be stored locally for privacy reasons and for the sake of the performance and scalability of the DHT. Cart data can be exported and imported so that whenever run neroshop on a different system or device, you'll still have access to your cart data.
+
+While the shopping cart is a multi-vendor cart, it is generally recommended to place separate orders requests for products sold by different sellers.
 
 ### Orders
 
