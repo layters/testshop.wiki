@@ -78,6 +78,7 @@ Sellers can also receive ratings from users that have previously made purchases 
 
 
 
+### Categories
 
 
 
