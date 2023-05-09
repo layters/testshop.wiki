@@ -1,10 +1,8 @@
 Daemons
 -------
-The backend consists of two daemon executables, the main daemon server, `neromon` which consists of two separate threads: a `peer_thread` that performs peer discovery via a UDP-based DHT node and an `ipc_thread` that handles the communication between the local daemon server and GUI client.
+The backend consists of a single daemon executable, the main daemon server, `neromon` which consists of three separate threads: a `dht_thread` that performs peer discovery and data storage via a UDP-based DHT node and an `ipc_thread` that handles the communication between the local daemon server and GUI client, and finally, a `rpc_thread` which is solely used for processing JSON-RPC requests from outside clients and can be used as an API.
 
-_The `ipc_thread` server and client are based on `TCP` (Transmission Control Protocol) while the `peer_thread` uses `UDP` (User Datagram Protocol)_
-
-The second executable is the `rpc_daemon` which is solely used for processing JSON-RPC requests from outside clients and can be used as an API.
+_The `ipc_thread` server and client are based on `TCP` (Transmission Control Protocol) as well as the `rpc_thread` server while the `dht_thread` uses `UDP` (User Datagram Protocol)_
 
 Accounts
 --------
