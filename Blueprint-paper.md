@@ -4,6 +4,9 @@ The backend consists of a single daemon executable, the main daemon server, `ner
 
 _The `ipc_thread` server and client are based on `TCP` (Transmission Control Protocol) as well as the `rpc_thread` server while the `dht_thread` uses `UDP` (User Datagram Protocol)_
 
+By default the IPC server binds to port 57740 while the RPC server binds to port 57741.
+The DHT node server binds to port 50881.
+
 Accounts
 --------
 Due to the decentralized nature of the neroshop application, account credentials such as passwords are neither used nor stored in any database. Instead, `Monero` addresses are stored in the DHT and are used as an identifier for each user. Your Monero private keys are never stored of course, so that means it is the responsibility of the user to ensure that their private keys are kept in a safe and secure place where it can be easily accessed whenever it is required to login. 
