@@ -38,11 +38,11 @@ From there, you should receive a pong message back from the server.
 
 ### Testing DHT
 
-To start out the network, you must run your node as a bootstrap node:
+To start the network, you must run your node as a bootstrap node:
 ```
 ./neromon --bootstrap
 ```
-Then in another terminal tab or window, open up neromon this time but without the bootstrap option:
+Then in another terminal tab or window, open up neromon again, but this time without the bootstrap option:
 ```
 ./neromon
 ```
