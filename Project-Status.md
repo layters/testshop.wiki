@@ -18,7 +18,7 @@ To run the RPC server, use the following command:
 
 Then you can open a browser and test the RPC network by typing `http://127.0.0.1:57741` in the address bar.
 
-A JSON-RPC error object should appear.
+A JSON-RPC error response should appear.
 
 
 
@@ -37,3 +37,16 @@ This should start up the IPC server. Then you can proceed to launch neroshop-con
 From there, you should receive a pong message back from the server.
 
 ### Testing DHT
+
+To start out the network, you must run your node as a bootstrap node:
+```
+./neromon --bootstrap
+```
+Then in another terminal tab or window, open up neromon this time but without the bootstrap option:
+```
+./neromon
+```
+
+The bootstrap node should then receive a `ping` and will respond with a `pong`. On receiving a ping, the bootstrap node will add the sender node to its own routing table. The sender node will also add the bootstrap node to its own routing table as soon it receives the pong from the bootstrap node.
+
+Afterwards, the sender node will send a `find_node` message to the bootstrap node and the bootstrap node will respond with a `nodes` message containing the closest nodes in the bootstrap node's routing table, which the sender node will also store in its own routing table.
