@@ -1,7 +1,7 @@
 May 12 2023
 ------
 
-I've been taking a break from GUI development for the past several weeks and so far, I've managed to create a fully functional RPC server that can handle requests from multiple clients concurrently. The IPC server is complete as well and it allows a single client (e.i. the local GUI client) to communicate with the local daemon server.
+I've been taking a break from GUI development for the past several weeks and so far, I've managed to create a fully functional RPC server that can handle requests from multiple clients concurrently. The IPC server is complete as well and it allows a single client (i.e. the local GUI client) to communicate with the local daemon server.
 
 The hardest part I had the most trouble with was the DHT network which consists of a node that acts as a server in the DHT network and handles peer discovery as well as data storage. Both the IPC client and any outside node can interact with the local node.
 So far, I've been able to test out the DHT network. To get the network up and running, I just need to set up a bootstrap node and hardcode it. The only obstacle I am facing now is how to connect to my local node via my public IP address rather than the loopback address (AKA "127.0.0.1") .
