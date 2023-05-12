@@ -24,7 +24,7 @@ A JSON-RPC error object should appear.
 
 ### Testing IPC
 
-To run the IPC normally, use the following command:
+To run the IPC server normally, use the following command:
 ```
 ./neromon
 ```
