@@ -8,3 +8,32 @@ So far, I've been able to test out the DHT network. To get the network up and ru
 Once I can accomplish this then I can actually go live with neroshop, but I need help with this so if anyone out there can help me then it would be highly appreciated.
 
 I still don't know how to make my monerod into a public node that can be accessed from any outside computer. I think this would be a first step for me in establishing a truly peer-to-peer network.
+
+### Testing RPC
+
+To run the RPC server, use the following command:
+```
+./neromon --enable-rpc
+```
+
+Then you can open a browser and test the RPC network by typing `http://127.0.0.1:57741` in the browser bar.
+
+A JSON-RPC error object should appear.
+
+
+
+### Testing IPC
+
+To run the IPC normally, use the following command:
+```
+./neromon
+```
+This should start up the IPC server. Then you can proceed to launch neroshop-console, which will act as the client and then send a message to the IPC server:
+```
+./neroshop-console
+> send
+```
+
+From there, you should receive a pong message back from the server.
+
+### Testing DHT
