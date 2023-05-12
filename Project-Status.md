@@ -16,7 +16,7 @@ To run the RPC server, use the following command:
 ./neromon --enable-rpc
 ```
 
-Then you can open a browser and test the RPC network by typing `http://127.0.0.1:57741` in the browser bar.
+Then you can open a browser and test the RPC network by typing `http://127.0.0.1:57741` in the address bar.
 
 A JSON-RPC error object should appear.
 
