@@ -85,8 +85,12 @@ Sellers can also receive ratings from users that have previously made purchases 
 
 
 
+## Search and Indexing
+Products can be searched via their name, category, tags, product codes.
+Sellers can be searched via their monero addresses and display names.
+Orders can be searched via their uuids.
 
-
+More info on search and indexing coming soon ...
 
 
 
