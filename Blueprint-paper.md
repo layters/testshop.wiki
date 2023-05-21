@@ -7,6 +7,8 @@ _The `ipc_thread` server and client are based on `TCP` (Transmission Control Pro
 By default the IPC server binds to port 57740 while the RPC server binds to port 57741.
 The DHT node server binds to port 50881.
 
+The GUI client, `neroshop` starts the daemon automatically on launch so there is no need to start the daemon manually. As for the command line interface, `neroshop-console`, the daemon must be manually started before opening the CLI.
+
 Accounts
 --------
 Due to the decentralized nature of the neroshop application, account credentials such as passwords are neither used nor stored in any database. Instead, `Monero` addresses are stored in the DHT and are used as an identifier for each user. Your Monero private keys are never stored of course, so that means it is the responsibility of the user to ensure that their private keys are kept in a safe and secure place where it can be easily accessed whenever it is required to login. 
