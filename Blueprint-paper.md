@@ -4,8 +4,8 @@ The backend consists of a single daemon executable, the main daemon server, `ner
 
 _The `ipc_thread` server and client are based on `TCP` (Transmission Control Protocol) as well as the `rpc_thread` server while the `dht_thread` uses `UDP` (User Datagram Protocol)_
 
-By default the IPC server binds to port 57740 while the RPC server binds to port 57741.
-The DHT node server binds to port 50881.
+By default the P2P (or DHT) server binds to port 50881 while the RPC server binds to port 50882.
+The IPC server binds to port 57740.
 
 The GUI client, `neroshop` starts the daemon automatically on launch so there is no need to start the daemon manually. As for the command line interface, `neroshop-console`, the daemon must be manually started before opening the CLI.
 
