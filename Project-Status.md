@@ -15,6 +15,7 @@ May 25 2023
 ------
 UPDATE: Throughout the past few weeks, I've been making a lot of progress implementing a peer-to-peer network, doing nothing but research and coding non-stop. So far there is a basic bootstrapping method in which all nodes contact one or more hard-coded bootstrap nodes via a `ping` message and once they've received a reply, the new node then proceeds to send a `find_node` message to the bootstrap node to retrieve a list of nodes that have also contacted the bootstrap node. The new node then contacts the `k` closest nodes in the list and if they respond, the new node adds the nodes into its own routing table. The other nodes in the list also add the new node to their own routing table.
 As more new nodes `join` the network, they can continue to build up their routing table with the nodes closest to their id.
+
 This protocol is based on the Kademlia DHT (Distributed Hash Table).
 
 Node periodic health checking has also recently been implemented to ensure that all nodes are healthy and to maintain a stable network.
