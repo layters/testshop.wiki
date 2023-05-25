@@ -9,6 +9,15 @@ Once I can accomplish this then I can actually go live with neroshop, but I need
 
 I still don't know how to make my `monerod` into a public node that can be accessed from any outside computer. I think this would be a first step for me in establishing a truly peer-to-peer network.
 
+May 25 2023
+------
+UPDATE: Throughout the few weeks, I've been making a lot of progress implementing a peer-to-peer network. So far there is a basic bootstrapping method in which all nodes contact one or more hard-coded bootstrap nodes via a `ping` message and once they've received a reply the new node then proceeds to send a `find_node` message to the bootstrap node to retrieve a list of nodes that have also contacted the bootstrap node. The new node then proceeds to contact all the nodes in the list and if they respond, the new node adds the nodes into its own routing table. The other nodes in the list also add the new node to their own routing table.
+As more new nodes `join` the network, they can continue to build up their routing table with the nodes closest to their id.
+
+Node periodic health checking has also been implemented to ensure that all nodes are healthy and maintain a stable network.
+
+There is still more work to do. Such as NAT traversal and automatic port forwarding for nodes that don't have opened ports. UPnP is being considered in order to allow nodes without port forwarding to join the network.
+
 ### Testing RPC
 
 To run the RPC server, use the following command:
