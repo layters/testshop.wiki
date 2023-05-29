@@ -11,7 +11,7 @@ The GUI client, `neroshop` starts the daemon automatically on launch so there is
 
 Accounts
 --------
-Due to the decentralized nature of the neroshop application, account credentials such as passwords are neither used nor stored in any database. Instead, `Monero` addresses are stored in the DHT and are used as an identifier for each user. Your Monero private keys are never stored of course, so that means it is the responsibility of the user to ensure that their private keys are kept in a safe and secure place where it can be easily accessed whenever it is required to login. 
+Due to the decentralized nature of the neroshop application, account credentials such as passwords are neither used nor stored in any database. Instead, primary `Monero` addresses are stored in the DHT and are used as an identifier for each user. Your Monero private keys are never stored of course, so that means it is the responsibility of the user to ensure that their private keys are kept in a safe and secure place where it can be easily accessed whenever it is required to login. 
 
 Wallet files (`.keys`) are generated during the registration process so it is very important that you set a strong password to prevent any entity with access to your computer from stealing your funds.
 
