@@ -148,5 +148,5 @@ A serialized product would look something like this:
     ]
 }
 ```
-Serialized data will not be stored in the DHT in JSON form, but in `binary` form via msgpack rather.
-Each data will be associated with a `key`, which represents the SHA-256 `hash of the data` taken from its `JSON` form.
+Serialized data will ~~not~~ be stored in the DHT in JSON form ~~but in `binary` form via msgpack rather.~~
+~~Each data will be associated with a `key`, which represents the SHA-256 `hash of the data` taken from its `JSON` form~~.
