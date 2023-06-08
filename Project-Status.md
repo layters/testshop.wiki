@@ -39,4 +39,4 @@ June 8, 2023
 The DHT network is nearing completion. I'd say its pretty functional. The only issue is there are no bootstrap nodes in the network lol.
 Also, I haven't fully transitioned from SQLite to DHT so that may take a while. I have to complete writing the GUI as well. Once I've completed the GUI then perhaps the platform will get more users which means more nodes will support the network by joining the network and keeping it alive.
 
-Another thing. Distributed indexing has been implemented which means that it will be easier to lookup products by their names, categories, location, seller ids etc. The search engine is pretty basic but I intend on improving it later on.
+Another thing. Distributed indexing has been implemented which means that it will be easier to lookup products by their names, categories, location, seller ids etc. The search engine is very basic but I intend on improving it later on.
