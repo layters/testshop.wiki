@@ -31,3 +31,7 @@ The only use for the local SQLite database is for mapping search terms to their 
 Basically, When a node receives a `put` request from another node wanting to store its data, the receiving node creates an index of the key-value pair data from `put` request and stores it in its hash table. This indexing data is also permanently stored in the local SQLite database and is utilized for advanced and efficient searches. We've taken a hybrid approach where both the DHT is used to transfer and receive data while the SQLite database is used for performing searches and mapping keys to human-readable text to make it easier for users to lookup products and services using only human-readable search terms and without the need of having direct knowledge of the corresponding DHT keys.
 
 The good thing about DHT network is that the more peers in the network, the less likely you are to lose your data, so make sure to support the network by running a neroshop node! :wink:
+
+June 8, 2023
+The DHT network is nearing completion. I'd say its pretty functional. The only issue is there are no bootstrap nodes in the network lol.
+Also, I haven't fully transitioned from SQLite to DHT so that may take a while. I have to complete writing the GUI as well. Once I've completed the GUI then perhaps the platform will get more users which means more nodes will support the network by keeping it alive.
