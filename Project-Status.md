@@ -11,6 +11,7 @@ Once I can accomplish this then I can actually go live with neroshop, but I need
 
 Edit: I've figured out how to forward my port, so now I can run my own neroshop bootstrap node that anyone can connect to through my public IP address.
 
+
 May 25 2023
 ------
 UPDATE: Throughout the past few weeks, I've been making a lot of progress implementing a peer-to-peer network, doing nothing but research and coding non-stop. So far there is a basic bootstrapping method in which all nodes contact one or more hard-coded bootstrap nodes via a `ping` message and once they've received a reply, the new node then proceeds to send a `find_node` message to the bootstrap node to retrieve a list of nodes that have also contacted the bootstrap node. The new node then contacts the `k` closest nodes in the list and if they respond, the new node adds the nodes into its own routing table. The other nodes in the list also add the new node to their own routing table.
@@ -32,6 +33,8 @@ Basically, When a node receives a `put` request from another node wanting to sto
 
 The good thing about DHT network is that the more peers in the network, the less likely you are to lose your data, so make sure to support the network by running a neroshop node! :wink:
 
+
 June 8, 2023
+------
 The DHT network is nearing completion. I'd say its pretty functional. The only issue is there are no bootstrap nodes in the network lol.
 Also, I haven't fully transitioned from SQLite to DHT so that may take a while. I have to complete writing the GUI as well. Once I've completed the GUI then perhaps the platform will get more users which means more nodes will support the network by keeping it alive.
