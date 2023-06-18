@@ -40,3 +40,10 @@ The DHT network is nearing completion. I'd say its pretty functional. The only i
 Also, I haven't fully transitioned from SQLite to DHT so that may take a while. I have to complete writing the GUI as well. Once I've completed the GUI then perhaps the platform will get more users which means more nodes will support the network by joining the network and keeping it alive.
 
 Another thing. Distributed indexing has been implemented which means that it will be easier to lookup products by their names, categories, location, seller ids etc. The search engine is very basic but I intend on improving it later on.
+
+June 18 2023
+------
+Before, all we had was a little GUI and no P2P backend, but now we have the P2P backend but an unfinished GUI. Right now, I lack the motivation to continue working on the GUI. It's filled with some issues and bugs. I would like help with those and if I can't figure out a way around these issues, I don't know if I should even continue with the GUI development. Maybe I just need more to to learn and research QML, I dunno 🤷🏿.
+
+There is also a lack of marketing. This project's existence won't be known and the app will be DOA (dead-on-arrival) without good and constant marketing.
+
