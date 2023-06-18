@@ -43,7 +43,7 @@ Another thing. Distributed indexing has been implemented which means that it wil
 
 June 18 2023
 ------
-Before, all we had was a little GUI and no P2P backend, but now we have the P2P backend but an unfinished GUI. Right now, I lack the motivation to continue working on the GUI. It's filled with some issues and bugs. I would like help with those and if I can't figure out a way around these issues, I don't know if I should even continue with the GUI development. Maybe I just need more to to learn and research QML, I dunno 🤷🏿.
+Before, all we had was a little GUI and no P2P backend, but now we have the P2P backend but an unfinished GUI. Right now, I lack the motivation to continue working on the GUI. It's filled with some issues and bugs. I would like help with those and if I can't figure out a way around these issues, I don't know if I should even continue with the GUI development. Maybe I just need more to to learn and research QML, I dunno 🤷🏿. I still have 6 pages to complete?
 
 There is also a lack of marketing. This project's existence won't be known and the app will be DOA (dead-on-arrival) without good and constant marketing.
 
