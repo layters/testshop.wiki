@@ -47,3 +47,11 @@ Before, all we had was a little GUI and no P2P backend, but now we have the P2P 
 
 There is also a lack of marketing. This project's existence won't be known and the app will be DOA (dead-on-arrival) without good and constant marketing.
 
+
+June 29 2023
+------
+Although I've developed a decentralized P2P network, there's no way to truly test it without external computers. And I only have one computer. I'll need to wait until I have enough money to buy a second one so I can actually stress test the network and see if the network works as intended and how well the network scales/performs.
+There's no marketing for this project so barely anyone knows of it which makes it harder to get volunteers to run bootstrap nodes. I can't run a bootstrap node either because my computer's internal IP changes frequently and at random, un-doing my manual port forwarding configuration. This makes it almost impossible to run a bootstrap node. The `miniupnp` automatic port forwarding library doesn't work for me at all even with UPnP enabled on my router. I'm not sure if it will work on someone else's computer. I really don't know what to do at this point.
+
+The only thing you can do now with the GUI application is list products. That's it. There's no cart page, no order checkout page or escrow system yet because the GUI development is far from completion.
+Maybe I should take a really long break from this. I spend too much working on this project, yet barely make any progress on it. I will probably come back someday dunno when or not.
