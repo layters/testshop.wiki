@@ -55,3 +55,5 @@ There's no marketing for this project so barely anyone knows of it which makes i
 
 The only thing you can do now with the GUI application is list products. That's it. There's no cart page, no order checkout page or escrow system yet because the GUI development is far from completion.
 Maybe I should take a really long break from this. I spend too much working on this project, yet barely make any progress on it. I will probably come back someday dunno when or not.
+
+Honestly, I'm ready to call it quits. I'm just a one-person team working on an extremely difficult and time-consuming project like a decentralized marketplace with no help from anyone. And this isn't even a fork of another project. It's been created from scratch, from nothing. I simply don't possess the knowledge or skills for something like this. Well, it was fun while it lasted ...
