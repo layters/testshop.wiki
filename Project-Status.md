@@ -50,7 +50,7 @@ There is also a lack of marketing. This project's existence won't be known and t
 
 June 29 2023
 ------
-Although I've developed a decentralized P2P network, there's no way to truly test it without external computers. And I only have one computer. I'll need to wait until I have enough money to buy a second one so I can actually stress test the network and see if the network works as intended and how well the network scales/performs.
+Although I've "developed" a decentralized P2P network, there's no way to truly test it without external computers. And I only have one computer. I'll need to wait until I have enough money to buy a second one so I can actually stress test the network and see if the network works as intended and how well the network scales/performs.
 There's no marketing for this project so barely anyone knows of it which makes it harder to get volunteers to run bootstrap nodes. I can't run a bootstrap node either because my computer's internal IP changes frequently and at random, un-doing my manual port forwarding configuration. This makes it almost impossible to run a bootstrap node. The `miniupnp` automatic port forwarding library doesn't work for me at all even with UPnP enabled on my router. I'm not sure if it will work on someone else's computer. I really don't know what to do at this point.
 
 The only thing you can do now with the GUI application is list products. That's it. There's no cart page, no order checkout page or escrow system yet because the GUI development is far from completion.
