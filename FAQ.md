@@ -38,3 +38,15 @@ Users are identified by their monero address and optional display name (if they 
 ### Will neroshop have an internal messaging feature?
 We still haven't come to a conclusion on that or its still being worked on, but for now, we will allow sellers to post their contact information, links to their matrix or other social media so that users on the platform will be able to contact them.
 
+### How would people running neroshop nodes be incentivized?
+For sellers, running a node would be like running a business so there won't be a need for incentives.
+
+In the near future, a new feature is expected to be introduced where users with the highest reputation can serve as arbitrators for the 2-of-3 escrow system. These users will be incentivized for fulfilling their role effectively.
+
+
+### What motivates you to keep going?
+1. The fact that there is a hidden force or group of entities who want to create a world of total surveillance and control with their CBDCs (Central Bank Digital Currency).
+Complaining about it would not solve anything. The only solution is to create an alternative world where humanity can be free from such atrocities.
+
+2. This is the second biggest project I've worked on (and will be my last). While my past projects have failed, I have high hopes that this one will succeed. When I first started working on this project, I did not know a thing about C++ smart pointers or what the heck a DHT even is. My networking sockets knowledge was also limited and basic.  So I've come a long way. I've made tons of mistakes along the way, but I'm improving little by little.
+This project gives me the opportunity to test my skills, to do something that seems impossible for others, and just have something to do with my free time/obsess over in my free time he-he 😁 ...
