@@ -45,12 +45,12 @@ In the near future, a new feature is expected to be introduced where users with 
 
 
 ### What motivates you to keep going?
-1. The fact that there is a hidden force or group of entities who want to create a world of total surveillance and control with their CBDCs (Central Bank Digital Currency).
+1. The fact that there is a hidden force or group of entities who want to create a world of total surveillance and control with their CBDCs (Central Bank Digital Currencies).
 
-Complaining about it would not solve anything. The only solution is to create an alternative world where humanity can be free from such atrocities.
+Complaining about it would not solve anything. The only solution is to create an alternative world or system where humanity can be free from such atrocities.
 
-2. This is the second biggest project I've worked on (and will surely be my last). While my past projects have failed, I have high hopes that this one will succeed. When I first started working on this project, I did not know a thing about C++ smart pointers or what the heck a DHT even is. My networking sockets knowledge was also limited and basic.  So I've come a long way. I've made tons of mistakes along the way, but I'm improving little by little.
+2. This is the second biggest project I've worked on (and will surely be my last). While my past projects have failed, I have high hopes that this one will succeed. When I first started working on this project, I did not know a thing about C++ smart pointers or what the heck a DHT even is. My networking sockets knowledge was also limited and very basic. So I'd say that I've come a long way. I've made tons of mistakes, but I'm improving little by little.
 
-This project gives me the opportunity to test my skills, to do something that seems impossible for most, and to just have something to do with my free time/obsess over in my free time he-he 😁 ...
+This project gives me the opportunity to test my skills, to do something that seems impossible for many, and to just have something to do with my free time/obsess over in my free time he-he 😁 ...
 
 3. I want to make a living off this of course, duh 🤑 !
