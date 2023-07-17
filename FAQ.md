@@ -17,11 +17,13 @@ Neroshop will support 3 types of payment options:
 The basic principals that we follow for this project are: privacy-first, free market principals, and finally, easy-of-use.
 
 ### Will neroshop support other cryptocurrencies besides Monero?
-We are looking to support other cryptocurrencies, specifically cryptocurrencies that are proven to be `private by default`. Other cryptocurrencies that the creator of this project has considered supporting are [`Wownero`](https://wownero.org/) and `PirateChain`. I am willing to support Bitcoin as well, but only on the condition that developers work with me on the project.
+We are looking to support other cryptocurrencies, specifically cryptocurrencies that are proven to be `private by default`. Other cryptocurrencies that the creator of this project has considered supporting are [`Wownero`](https://wownero.org/). I am willing to support Bitcoin as well, but only on the condition that developers work with me on the project.
 
 
 ### How will neroshop deal with illegal products such as child pornography?
 Because neroshop is uncensorable, illegal products such as child pornography cannot be censored. In order to combat this issue, neroshop disables illegal products by default. This can only be turned on manually but not from within the GUI application itself. Though this is ineffective in preventing CP from being listed, it is better than nothing.
+
+And no, I won't be implementing any bond-burn mechanism as it is too complex for me and I don't agree with burning other people's money.
 
 ### How can I contribute to neroshop if I don't know C or C++?
 - Even if you don't know how to code in C++, you can contribute by building the project and testing it to find any bugs or vulnerabilities within the program and reporting back to us. This can help us improve the code.
