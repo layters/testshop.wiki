@@ -22,9 +22,10 @@ We are looking to support other cryptocurrencies, specifically cryptocurrencies 
 
 ### How will neroshop deal with illegal products such as child pornography?
 Because neroshop is decentralized and censorship-resistant, illegal products such as child p0rnography cannot be censored. In order to combat this issue, neroshop disables illegal products by default. This can only be turned on manually but not from within the GUI application itself. Though this is ineffective in preventing CP from being listed, it is better than nothing.
+
 Very soon, peers will be able to blacklist certain nodes' IP addresses and in the near future, users will also have the ability to block listings containing certain keywords.
 
-And no, I won't be implementing any bond-burn mechanism as it is too complex for me and I don't agree with burning other people's money.
+And no, I won't be implementing any bond-burn mechanism as it is too complex for me and I don't agree with burning other people's money 🤷🏿‍♂️.
 
 ### How can I contribute to neroshop if I don't know C or C++?
 - Even if you don't know how to code in C++, you can contribute by building the project and testing it to find any bugs or vulnerabilities within the program and reporting back to us. This can help us improve the code.
