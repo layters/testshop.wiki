@@ -93,13 +93,11 @@ Sellers can also receive ratings from users that have previously made purchases 
 
 
 ## Search and Indexing
-Products can be searched via their name, category, tags, product codes.
-Sellers can be searched via their monero addresses ~~and display names~~.
-Orders can be searched via their uuids.
+- Products can be searched via their name, category, tags, product codes.
+- Sellers can be searched via their monero addresses ~~and display names~~.
+- Orders can be searched via their uuids.
 
-More info on search and indexing coming soon ...
-
-All bootstrap nodes will act as a centralized indexing service, storing all keyword + DHT key mappings. Regular nodes will also store the same indexing data. So basically a Hybrid indexing mechanism.
+All bootstrap nodes will act as a centralized indexing service, storing all keyword + DHT key mappings. Regular nodes will also store the same indexing data. So basically forming a Hybrid indexing system.
 
 Indexing data is stored in the local SQLite database file for quicker access and to perform efficient search operations using SQLite's FTS5 (Full-text Search 5) feature.
 
