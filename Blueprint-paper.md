@@ -89,7 +89,8 @@ Sellers can also receive ratings from users that have previously made purchases 
 ## Categories
 
 
-
+## Digital signatures
+All accounts and listings will be automatically signed using your Monero private keys. This helps to verify that the ownership of the data belongs to the user whenever the user wants to modify the data.
 
 
 ## Search and Indexing
