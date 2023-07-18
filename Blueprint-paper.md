@@ -19,14 +19,19 @@ Wallet files (`.keys`) are generated during the registration process so it is ve
 Additionally, upon registration, users can set an optional display name if they prefer to. The display name will be associated with the user's monero address (ID) and also stored in the DHT. A display name helps to make neroshop more user-friendly in my opinion.
 
 ### Avatars
-Users can also upload their own avatars. Supported image formats include `png`, `jpeg`, `bmp`, `gif`, and `svg`. Images cannot exceed `256` KB (kilobytes) in size.
+Users can also upload their own avatars. Supported image formats include `png`, `jpeg`, `bmp`, `gif`, and `svg`. Images will be scaled down to 200x200 pixels.
+
+### Encryption Keys
+On registration, RSA-4096 public and private key pairs are automatically generated and saved locally on the machine that is currently running neroshop. These keys will be used for encryption and decryption messages containing sensitive information such as your shipping address, legal name, and contact information.
+A copy of your public key is stored in the DHT, but not the private key.
+This means you must backup your RSA private keys whenever you have the chance and make sure not to lose it.
 
 Marketplace
 -----------
 Neroshop is a multi-vendor marketplace where all users can list their own products and set their properties and attributes. There are an abundance of options you can apply to your product listing so you'll almost never have a problem with finding an attribute that your product needs to have set.
 
 ### Products
-Products must be and will be automatically registered upon listing. Just like with Amazon, sellers can list the same registered products that have the same exact ID to avoid the unnecessary registration of duplicate products. All listings will be separate from registered products and each listing will remain unique for each seller.
+Products and listings were once two separate pieces of data, but have now been merged so each listing contains a product. All listings will have their own UUID (Universally Unique Identifier) to ensure that the DHT key for each listing is unique.
 
 Products can have several properties as listed below:
 ```
@@ -59,12 +64,12 @@ Products can have several properties as listed below:
 ### Listings
 
 ### Carts
-For now carts can be stored in encrypted form within the DHT and also stored locally in an sqlite3 database file, but very soon carts will only be able to be stored locally for privacy reasons and for the sake of the performance and scalability of the DHT. Cart data can be exported and imported so that whenever run neroshop on a different system or device, you'll still have access to your cart data.
+For now carts can be stored in encrypted form within the DHT and also stored locally in an sqlite3 database file, but very soon carts will only be able to be stored locally for privacy reasons and for the sake of the performance and scalability of the DHT. Cart data can be exported and imported so that whenever you run neroshop on a different system or device, you'll still have access to your cart data.
 
 While the shopping cart is a multi-vendor cart, it is generally recommended to place separate orders requests for products sold by different sellers.
 
 ### Orders
-Sellers will be notified the moment a user places an order request. Orders can be paid in `Monero`. There are three payment options paying customers can choose from: `Escrow`, `Multisig`, and `Finalize`. More information on the payment options can be found [here](https://github.com/larteyoh/testshop/wiki/FAQ#what-payment-options-are-supported). Also, there are two different delivery methods: `Delivery`, for regular shipping and `Pickup` which is ideal for when a Seller is located in the same area as the customer. Sensative information such as shipping addresses will be `encrypted` using the seller's RSA or PGP public key which can be retrieved from the DHT and must be decrypted by the seller using their private key.
+Sellers will be notified the moment a user places an order request. Orders can be paid in `Monero`. There are three payment options paying customers can choose from: `Escrow`, `Multisig`, and `Finalize`. More information on the payment options can be found [here](https://github.com/larteyoh/testshop/wiki/FAQ#what-payment-options-are-supported). Also, there are two different delivery methods: `Delivery`, for regular shipping and `Pickup` which is ideal for when a Seller is located in the same area as the customer. Sensitive information such as shipping addresses will be `encrypted` using the seller's RSA or PGP public key which can be retrieved from the DHT and must be decrypted by the seller using their private key, which is stored locally on the seller's device.
 
 ### Favorites (wishlists)
 Users can "favorite" an item or service that they like or just want to save for later. Just like with cart data, wishlist data will be stored locally on the user's device, but can be exported and imported in case the user switches to a different system or device.
@@ -89,12 +94,16 @@ Sellers can also receive ratings from users that have previously made purchases 
 
 ## Search and Indexing
 Products can be searched via their name, category, tags, product codes.
-Sellers can be searched via their monero addresses and display names.
+Sellers can be searched via their monero addresses ~~and display names~~.
 Orders can be searched via their uuids.
 
 More info on search and indexing coming soon ...
 
+All bootstrap nodes will act as a centralized indexing service, storing all keyword + DHT key mappings. Regular nodes will also store the same indexing data. So basically a Hybrid indexing mechanism.
 
+Indexing data is stored in the local SQLite database file for quicker access and to perform efficient search operations using SQLite's FTS5 (Full-text Search 5) feature.
+
+DHT Keys that have gone lost or missing will be deleted from a user's database file.
 
 
 
