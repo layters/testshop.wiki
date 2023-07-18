@@ -7,7 +7,7 @@ The neroshop code base is divided into 4 parts for flexibility, readability and 
 
 The `core` directory is also divided into sections:
 - [`.`](https://github.com/larteyoh/testshop/tree/main/src/core/): the root directory which contains marketplace-specific code that have to do with products, listings, orders, etc.
-- [`crypto`](https://github.com/larteyoh/testshop/tree/main/src/core/crypto): contains cryptocurrency algorithms such as SHA-256 hash functions and public-key encryption algorithms like RSA.
+- [`crypto`](https://github.com/larteyoh/testshop/tree/main/src/core/crypto): contains cryptographic algorithms such as SHA-256 hash functions and public-key encryption algorithms like RSA.
 - [`database`](https://github.com/larteyoh/testshop/tree/main/src/core/database): contains code for specific databases such as sqlite3 or lmdb
 - [`network`](https://github.com/larteyoh/testshop/tree/main/src/core/network): contains code for privacy networks such as Tor and i2p.
 - [`price`](https://github.com/larteyoh/testshop/tree/main/src/core/price): contains APIs from several cryptocurrency price aggregators and cryptocurrency exchanges used for fetching currency prices.
