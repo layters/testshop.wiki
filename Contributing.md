@@ -40,7 +40,7 @@ A JSON-RPC error response should appear.
 
 
 
-## Testing IPC
+## Testing CLI
 
 To run the IPC server normally, use the following command:
 ```
