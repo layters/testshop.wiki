@@ -6,7 +6,7 @@ There are many ways that you can contribute.
 - Sharing this project so more people can learn about its existence
 - Support the neroshop network by running your own neroshop node or volunteering to become a bootstrap node (once the network goes live)
 
-**Please refer to [the coding guidelines](https://github.com/larteyoh/testshop/wiki/Coding-guidelines) if you would like to contribute code but not sure how to get started.**
+**Please refer to [the coding guidelines](https://github.com/larteyoh/testshop/wiki/Coding-guidelines) if you would like to contribute code but not sure how or where to get started.**
 
 
 
