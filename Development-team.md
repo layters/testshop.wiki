@@ -1,6 +1,6 @@
 Current
 --------------
-- [larteyoh](https://github.com/larteyoh)
+- [layter](https://github.com/layters)
 
 Former
 --------------
