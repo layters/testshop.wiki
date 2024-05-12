@@ -45,13 +45,13 @@ To run the IPC server normally, use the following command:
 ```
 ./neromon
 ```
-This should start up the IPC server. Then you can proceed to launch neroshop-console, which will act as the client and then send a message to the IPC server:
+This should start up the IPC server. Then you can proceed to launch neroshop-console, which will act as the client and then send a `get` request to the IPC server:
 ```
 ./neroshop-console
-> send
+> get status
 ```
 
-From there, you should receive a pong message back from the server.
+From there, you should receive a response back from the server.
 
 
 
