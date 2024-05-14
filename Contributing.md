@@ -18,7 +18,7 @@ To run the GUI application, use the following command:
 ```
 ./neroshop
 ```
-By default, the GUI runs the daemon in a separate detached process so there's no need to worry about that unless you're using `neroshop-console`, but if you really need to observe what is going on behind the scenes, you can still launch the daemon from within the terminal before launching the GUI application.
+By default, the GUI runs the daemon in a separate detached process so there's no need to worry about that unless you're using `neroshop-console`, but if you really need to observe what is going on behind the scenes in a separate terminal, you can still launch the daemon from within the terminal before launching the GUI application.
 
 The GUI should automatically detect whether the daemon is running in the background or not.
 
@@ -45,7 +45,7 @@ To run the IPC server normally, use the following command:
 ```
 ./neromon
 ```
-This should start up the IPC server. Then you can proceed to launch neroshop-console, which will act as the client and then send a `get` request to the IPC server:
+This should start up the IPC server. Then you can proceed to launch `neroshop-console`, which will act as the client and then send a `get` request to the IPC server:
 ```
 ./neroshop-console
 > get status
@@ -57,17 +57,16 @@ From there, you should receive a response back from the server.
 
 ## Testing DHT
 
-If you would like to stress test the network locally, you must add localhost to the list of bootstrap nodes in [src/neroshop_config.hpp](https://github.com/layters/testshop/blob/main/src/neroshop_config.hpp#L116) like this: `{"127.0.0.1", NEROSHOP_P2P_DEFAULT_PORT},` and then rebuild the project to apply the changes.
+If you would like to stress test the network locally, you must add localhost to the list of bootstrap nodes found in [src/neroshop_config.hpp](https://github.com/layters/testshop/blob/main/src/neroshop_config.hpp#L116) like this: `{"127.0.0.1", NEROSHOP_P2P_DEFAULT_PORT}` and then rebuild the project to apply the changes.
 After that, you can start multiple instances of `neromon`. The first instance will of course be assigned the role of a bootstrap node.
 
-To start the network, you must run your node as a bootstrap node (assuming your node's IP is hard-coded into the software):
+
+### Dynamic bootstrapping
+To start the network, you must run your node as a bootstrap node (assuming your node's IP is not hard-coded into the software):
 ```
 ./neromon --bootstrap
 ```
-Then in another terminal tab or window, open up neromon again, but this time without the bootstrap option:
-```
-./neromon
-```
+This lets the seed nodes and regular nodes know that you want to identify your node as a bootstrap node.
 
 The bootstrap node(s) should then receive a `ping` and will respond with a `pong`. On receiving a ping, the bootstrap node(s) will add the sender node to its own routing table. ~The sender node will also add the bootstrap node(s) to its own routing table as soon as it receives the pong from the bootstrap node(s)~.
 
