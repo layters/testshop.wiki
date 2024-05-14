@@ -20,8 +20,8 @@ The basic principals that we follow for this project are: privacy-first, free ma
 We are looking to support other cryptocurrencies, specifically cryptocurrencies that are proven to be `private by default`. Other cryptocurrencies that the creator of this project has considered supporting are [`Wownero`](https://wownero.org/). I am willing to support Bitcoin as well, but only on the condition that developers work with me on the project. It might be easier to fork the project to support coins like Bitcoin and Wownero.
 
 
-### How will neroshop deal with illicit listings such as CSAM (Child sexual abuse material)?
-Because neroshop is decentralized and censorship-resistant, illegal products such as CSAM cannot be censored. In order to combat this issue, neroshop disables illicit listings by default. This can only be turned on manually but not from within the GUI application itself. Though this is ineffective in preventing CSAM from being listed, it is better than nothing.
+### How will neroshop deal with illicit listings such as CSAM (child sexual abuse material)?
+Because neroshop is decentralized and censorship-resistant, illegal listings such as CSAM cannot be censored. In order to combat this issue, neroshop disables illicit listings by default. This can only be turned on manually but not from within the GUI application itself. Though this is ineffective in preventing CSAM from being listed, it is better than nothing.
 
 Very soon, peers will be able to blacklist certain nodes' IP addresses and in the near future, users will also have the ability to block certain listings.
 
