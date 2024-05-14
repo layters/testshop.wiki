@@ -4,7 +4,7 @@ There are many ways that you can contribute.
     - Issues labeled [`urgent`](https://github.com/larteyoh/testshop/issues?q=label%3Aurgent+) are the highest priority issues and are required for the project to move forward. These issues may include a bounty reward as well.
 - Help us [test](#testing) the software and report any bugs or vulnerabilities found in the code as a GitHub [issue](https://github.com/larteyoh/testshop/issues)
 - Sharing this project so more people can learn about its existence
-- Support the neroshop network by running your own neroshop node or volunteering to become a bootstrap node (once the network goes live)
+- Support the neroshop network by running your own neroshop node or volunteering to become a seed node (once the network goes live)
 
 **Please refer to [the coding guidelines](https://github.com/larteyoh/testshop/wiki/Coding-guidelines) if you would like to contribute code but not sure how or where to get started.**
 
@@ -57,8 +57,8 @@ From there, you should receive a response back from the server.
 
 ## Testing DHT
 
-If you would like to stress test the network locally, you must add localhost to the list of bootstrap nodes found in [src/neroshop_config.hpp](https://github.com/layters/testshop/blob/main/src/neroshop_config.hpp#L116) like this: `{"127.0.0.1", NEROSHOP_P2P_DEFAULT_PORT}` and then rebuild the project to apply the changes.
-After that, you can start multiple instances of `neromon`. The first instance will of course be assigned the role of a bootstrap node.
+If you would like to stress test the network locally, you must add localhost to the list of seed nodes found in [src/neroshop_config.hpp](https://github.com/layters/testshop/blob/main/src/neroshop_config.hpp#L116) like this: `{"127.0.0.1", NEROSHOP_P2P_DEFAULT_PORT}` and then rebuild the project to apply the changes.
+After that, you can start multiple instances of `neromon`. The first instance will of course be assigned the role of a seed node.
 
 
 ### Dynamic bootstrapping
@@ -66,19 +66,21 @@ To start the network, you must run your node as a bootstrap node (assuming your 
 ```
 ./neromon --bootstrap
 ```
-This lets the seed nodes and regular nodes know that you want to identify your node as a bootstrap node.
+This lets the initial seed nodes and regular nodes know that you want to identify your node as a bootstrap node.
 
-The bootstrap node(s) should then receive a `ping` and will respond with a `pong`. On receiving a ping, the bootstrap node(s) will add the sender node to its own routing table. ~The sender node will also add the bootstrap node(s) to its own routing table as soon as it receives the pong from the bootstrap node(s)~.
 
-Afterwards, the sender node will send a `find_node` message to the bootstrap node(s) and the bootstrap node(s) will respond with a `nodes` message containing the closest nodes in the bootstrap nodes' routing table, which the sender node will also contact and then store in its own routing table.
+### The joining process
+The seed node(s) should then receive a `ping` and will respond with a `pong`. On receiving a ping, the seed node(s) will add the sender node to its own routing table. ~The sender node will also add the seed node(s) to its own routing table as soon as it receives the pong from the seed node(s)~.
+
+Afterwards, the sender node will send a `find_node` message to the seed node(s) and the seed node(s) will respond with a `nodes` message containing the closest nodes in the seed nodes' routing table, which the sender node will also contact and then store in its own routing table.
 
 The is what is called the `join` process and it will be how all nodes join the network.
 
 
-### The joining process
-When a node "joins" the network, it connects to a few or several hardcoded bootstrap nodes.
-A hardcoded bootstrap node cannot join the network. Instead they create or "start the network".
-When a bootstrap node dies due to an outage or other issue, its network becomes isolated from the wider network and its connected nodes become unreachable. The moment the bootstrap node comes back online, it will attempt to rebuild its routing table to re-connect with the isolated nodes that it once lost so that when new nodes join the network through the bootstrap node, it can share its routing table with the newly joined nodes.
+### Seed node recovery
+When a node "joins" the network, it connects to a few or several hardcoded seed nodes.
+A hardcoded seed node cannot join the network. Instead they create or "start the network".
+When a seed node dies due to an outage or other issue, its network becomes isolated from the wider network and its connected nodes become unreachable. The moment the seed node comes back online, it will attempt to rebuild its routing table to re-connect with the isolated nodes that it once lost so that when new nodes join the network through the seed node, it can share its routing table with the newly joined nodes.
 
 
 ### Running a public node
