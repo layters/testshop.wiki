@@ -57,6 +57,9 @@ From there, you should receive a response back from the server.
 
 ## Testing DHT
 
+If you would like to stress test the network locally, you must add localhost to the list of bootstrap nodes in [src/neroshop_config.hpp](https://github.com/layters/testshop/blob/main/src/neroshop_config.hpp#L116) like this: `{"127.0.0.1", NEROSHOP_P2P_DEFAULT_PORT},` and then rebuild the project to apply the changes.
+After that, you can start multiple instances of `neromon`. The first instance will of course be assigned the role of a bootstrap node.
+
 To start the network, you must run your node as a bootstrap node (assuming your node's IP is hard-coded into the software):
 ```
 ./neromon --bootstrap
@@ -66,9 +69,9 @@ Then in another terminal tab or window, open up neromon again, but this time wit
 ./neromon
 ```
 
-The bootstrap node should then receive a `ping` and will respond with a `pong`. On receiving a ping, the bootstrap node will add the sender node to its own routing table. The sender node will also add the bootstrap node to its own routing table as soon as it receives the pong from the bootstrap node.
+The bootstrap node(s) should then receive a `ping` and will respond with a `pong`. On receiving a ping, the bootstrap node(s) will add the sender node to its own routing table. ~The sender node will also add the bootstrap node(s) to its own routing table as soon as it receives the pong from the bootstrap node(s)~.
 
-Afterwards, the sender node will send a `find_node` message to the bootstrap node and the bootstrap node will respond with a `nodes` message containing the closest nodes in the bootstrap node's routing table, which the sender node will also contact and then store in its own routing table.
+Afterwards, the sender node will send a `find_node` message to the bootstrap node(s) and the bootstrap node(s) will respond with a `nodes` message containing the closest nodes in the bootstrap nodes' routing table, which the sender node will also contact and then store in its own routing table.
 
 The is what is called the `join` process and it will be how all nodes join the network.
 
