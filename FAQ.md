@@ -5,7 +5,7 @@ Neroshop is an experiment that aims to develop a fully and truly decentralized p
 Bisq is a `decentralized exchange` for trading between cryptocurrencies and fiats while Neroshop is a `decentralized marketplace` for buying and selling either goods or services using the [`Monero`](https://www.getmonero.org/) cryptocurrency.
 
 ### What makes neroshop different from other decentralized marketplaces such as OpenBazaar?
-Neroshop is uncensorable and aims to be a marketplace where both "illegal" and non-illegal products can be listed. This is what makes it a true free market and why it often attracts DNM (dark net market) users who seek refuge from DNMs that have either shutdown, exit-scammed or been taken down by government entities to the platform.
+Neroshop is uncensorable and aims to be a marketplace where both "illicit" and non-illicit products can be listed. This is what makes it a true free market and why it often attracts DNM (dark net market) users who seek refuge from DNMs that have either shutdown, exit-scammed or been taken down by government entities to the platform.
 
 ### What payment options are supported?
 Neroshop will support 3 types of payment options:
@@ -17,13 +17,13 @@ Neroshop will support 3 types of payment options:
 The basic principals that we follow for this project are: privacy-first, free market principals, and finally, easy-of-use.
 
 ### Will neroshop support other cryptocurrencies besides Monero?
-We are looking to support other cryptocurrencies, specifically cryptocurrencies that are proven to be `private by default`. Other cryptocurrencies that the creator of this project has considered supporting are [`Wownero`](https://wownero.org/). I am willing to support Bitcoin as well, but only on the condition that developers work with me on the project.
+We are looking to support other cryptocurrencies, specifically cryptocurrencies that are proven to be `private by default`. Other cryptocurrencies that the creator of this project has considered supporting are [`Wownero`](https://wownero.org/). I am willing to support Bitcoin as well, but only on the condition that developers work with me on the project. It might be easier to fork the project to support coins like Bitcoin and Wownero.
 
 
-### How will neroshop deal with illegal products such as child pornography?
-Because neroshop is decentralized and censorship-resistant, illegal products such as child p0rnography cannot be censored. In order to combat this issue, neroshop disables illegal products by default. This can only be turned on manually but not from within the GUI application itself. Though this is ineffective in preventing CP from being listed, it is better than nothing.
+### How will neroshop deal with illicit listings such as CSAM (Child sexual abuse material)?
+Because neroshop is decentralized and censorship-resistant, illegal products such as CSAM cannot be censored. In order to combat this issue, neroshop disables illicit listings by default. This can only be turned on manually but not from within the GUI application itself. Though this is ineffective in preventing CSAM from being listed, it is better than nothing.
 
-Very soon, peers will be able to blacklist certain nodes' IP addresses and in the near future, users will also have the ability to block listings containing certain keywords.
+Very soon, peers will be able to blacklist certain nodes' IP addresses and in the near future, users will also have the ability to block certain listings.
 
 And no, I won't be implementing any bond-burn mechanism as it is too complex for me and I don't agree with burning other people's money 🤷🏿‍♂️.
 
@@ -37,7 +37,7 @@ And no, I won't be implementing any bond-burn mechanism as it is too complex for
 The goal is to enable Tor or i2p for routing your internet traffic by default so that your IP address will not be exposed to prying eyes. Also, no account credentials are stored or recorded so that means you hold the keys to your account, and definitely not the neroshop team. Messages will also encrypted using user's RSA or PGP public keys and must be decrypted using the corresponding private keys.
 
 ### How are neroshop users identified in the network?
-Users are identified by their monero address and optional display name (if they choose to create one)
+Users are identified by their monero primary address and optional display name (if they choose to create one)
 
 ### Will neroshop have an internal messaging feature?
 We still haven't come to a conclusion on that or its still being worked on, but for now, we will allow sellers to post their contact information, links to their matrix or other social media so that users on the platform will be able to contact them.
@@ -45,11 +45,11 @@ We still haven't come to a conclusion on that or its still being worked on, but 
 ### How would people running neroshop nodes be incentivized?
 For sellers, running a node would be like running a business so there won't be a need for incentives.
 
-In the near future, a new feature is expected to be introduced where users with the highest reputation can serve as arbitrators for the 2-of-3 escrow system. These users will be incentivized for fulfilling their role effectively.
+In the near future, a new feature is expected to be introduced where users with the highest reputation and most trades can serve as arbitrators for the 2-of-3 escrow system. These users will be incentivized for fulfilling their role effectively.
 
 
 ### What motivates you to keep going?
-1. The fact that there is a hidden force or group of entities who want to create a world of total surveillance and control with their CBDCs (Central Bank Digital Currencies).
+1. The fact that there is a hidden force or group of entities as well as a legalized mafia with a monopoly on violence who want to create a world of total surveillance and control with their CBDCs (Central Bank Digital Currencies).
 
 Complaining about it would not solve anything. The only solution is to create an alternative world or system where humanity can be free from such atrocities.
 
