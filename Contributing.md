@@ -3,7 +3,7 @@ There are many ways that you can contribute.
 - Creating [pull requests](https://github.com/larteyoh/testshop/pulls) that solve issues found on the [issues page](https://github.com/larteyoh/testshop/issues)
     - Issues labeled [`urgent`](https://github.com/larteyoh/testshop/issues?q=label%3Aurgent+) are the highest priority issues and are required for the project to move forward. These issues may include a bounty reward as well.
 - Help us [test](#testing) the software and report any bugs or vulnerabilities found in the code as a GitHub [issue](https://github.com/larteyoh/testshop/issues)
-- Sharing this project so more people can learn about its existence
+- Sharing this project with other C/C++ developers who might be interested in helping to build the project
 - Support the neroshop network by running your own neroshop node or volunteering to become a seed node (once the network goes live)
 
 **Please refer to [the coding guidelines](https://github.com/larteyoh/testshop/wiki/Coding-guidelines) if you would like to contribute code but not sure how or where to get started.**
