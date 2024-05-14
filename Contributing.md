@@ -76,6 +76,12 @@ Afterwards, the sender node will send a `find_node` message to the bootstrap nod
 The is what is called the `join` process and it will be how all nodes join the network.
 
 
+### The joining process
+When a node "joins" the network, it connects to a few or several hardcoded bootstrap nodes.
+A hardcoded bootstrap node cannot join the network. Instead they create or "start the network".
+When a bootstrap node dies due to an outage or other issue, its network becomes isolated from the wider network and its connected nodes become unreachable. The moment the bootstrap node comes back online, it will attempt to rebuild its routing table to re-connect with the isolated nodes that it once lost so that when new nodes join the network through the bootstrap node, it can share its routing table with the newly joined nodes.
+
+
 ### Running a public node
 To run a public node, you must include the `--public` flag when starting the daemon:
 ```
