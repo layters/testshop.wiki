@@ -23,9 +23,9 @@ We are looking to support other cryptocurrencies, specifically cryptocurrencies 
 ### How will neroshop deal with illicit listings such as CSAM (child sexual abuse material)?
 Because neroshop is decentralized and censorship-resistant, illegal listings such as CSAM cannot be censored. In order to combat this issue, neroshop disables illicit listings by default. This can only be turned on manually but not from within the GUI application itself. Though this is ineffective in preventing CSAM from being listed, it is better than nothing.
 
-Very soon, peers will be able to blacklist certain nodes' IP addresses and in the near future, users will also have the ability to block certain listings.
+Very soon, peers will be able to blacklist certain nodes' b32.i2p addresses and in the near future, users will also have the ability to block certain listings from being displayed.
 
-And no, I won't be implementing any bond-burn mechanism for CSAM because it will affect even innocent sellers and make them a target for the feds (who surely have the resources) to take down their listings. There are better solutions that I will definitely look at to combat this issue without having to censor any listing.
+And no, I won't be implementing any bond-burn mechanism for CSAM because it will affect even innocent sellers and make them a target for the feds (who surely have the resources) to take down their listings. There are  other better solutions that I will definitely look at to combat this issue without having to censor any listing.
 I don't want to see any CSAM listings either, but this idea goes against the whole point of neroshop being an **uncensorable** free market. To even propose an idea such as this, is just bizarre and proves to me that you are certainly part of the "think about the children" crowd or you're probably a fed agent trying to sabotage the project.
 
 ### How can I contribute to neroshop if I don't know C or C++?
