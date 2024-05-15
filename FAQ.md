@@ -25,7 +25,8 @@ Because neroshop is decentralized and censorship-resistant, illegal listings suc
 
 Very soon, peers will be able to blacklist certain nodes' IP addresses and in the near future, users will also have the ability to block certain listings.
 
-And no, I won't be implementing any bond-burn mechanism as it is too complex for me and I don't agree with burning other people's money 🤷🏿‍♂️.
+And no, I won't be implementing any bond-burn mechanism for CSAM because it will affect even innocent sellers and make them a target for the feds (who surely have the resources) to take down their listings. There are better solutions that I will definitely look at to combat this issue without having to censor any listing.
+I don't want to see any CSAM listings either, but this idea goes against the whole point of neroshop being an **uncensorable** free market. To even propose an idea such as this, is just bizarre and proves to me that you are certainly part of the "think about the children" crowd or you're probably a fed agent trying to sabotage the project.
 
 ### How can I contribute to neroshop if I don't know C or C++?
 - Even if you don't know how to code in C++, you can contribute by building the project and testing it to find any bugs or vulnerabilities within the program and reporting back to us. This can help us improve the code.
