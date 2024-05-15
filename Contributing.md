@@ -82,6 +82,11 @@ When a node "joins" the network, it connects to a few or several hardcoded seed 
 A hardcoded seed node cannot join the network. Instead they create or "start the network".
 When a seed node dies due to an outage or other issue, its network becomes isolated from the wider network and its connected nodes become unreachable. The moment the seed node comes back online, it will attempt to rebuild its routing table to re-connect with the isolated nodes that it once lost so that when new nodes join the network through the seed node, it can share its routing table with the newly joined nodes.
 
+### Privacy of nodes
+Currently, clearnet IP addresses are being used but once i2pd SAMv3 integration is completed, all nodes (both seednodes and regular nodes) will be identified with eepsite addresses (i2p addresses), which will protect users' location and allow peers to remain anonymous.
+
+It is also safe to run a seednode as seednodes will be anonymized with i2p addresses and seednodes do not participate in message forwarding nor data storing. Instead they act as entry points for new nodes joining the network. Seed nodes will store i2p addresses in order to recovery after experiencing an outage or other technical issues.
+
 
 ### Running a public node
 To run a public node, you must include the `--public` flag when starting the daemon:
