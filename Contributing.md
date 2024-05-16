@@ -61,6 +61,11 @@ If you would like to stress test the network locally, you must add localhost to 
 After that, you can start multiple instances of `neromon`. The first instance will of course be assigned the role of a seed node.
 
 
+### Running a (hardcoded) seed node
+It is **highly** recommended to run seed nodes in their own separate terminal from the GUI or CLI terminal. Seed nodes cannot interact with the GUI or CLI clients through the IPC server. Only regular nodes can interact with the GUI and CLI clients. 
+To use the GUI or CLI, a seed node operator must run a second daemon instance.
+
+
 ### Dynamic bootstrapping
 To start the network, you must run your node as a bootstrap node (assuming your node's IP is not hard-coded into the software):
 ```
