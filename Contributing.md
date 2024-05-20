@@ -58,7 +58,8 @@ From there, you should receive a response back from the server.
 ## Testing DHT
 
 If you would like to stress test the network locally, you must add localhost to the list of seed nodes found in [src/neroshop_config.hpp](https://github.com/layters/testshop/blob/main/src/neroshop_config.hpp#L116) like this: `{"127.0.0.1", NEROSHOP_P2P_DEFAULT_PORT}` and then rebuild the project to apply the changes.
-After that, you can start multiple instances of `neromon`. The first instance will of course be assigned the role of a seed node.
+After that, you can spawn multiple instances of `neromon`. The first instance will of course be assigned the role of a seed node.
+The GUI will only connect to a random non-hardcoded daemon instance. You may create listings, send messages, and terminate daemon instances. As long as at least one daemon instance has the data stored in its own hash table, the data can be fetched.
 
 
 ### Running a (hardcoded) seed node
@@ -94,7 +95,7 @@ It is also safe to run a seednode as seednodes will be anonymized with i2p addre
 
 
 ### Data removal
-It is impossible to remove data from the neroshop DHT network unless the data was originally created with a **fixed** expiration date. Data such as listings can only have its quantity reduced to zero.
+It is impossible to remove data from the neroshop DHT network unless the data was originally created with a **fixed** expiration date. Data such as listings can only have its quantity reduced to zero if they did not originally have an expiration date.
 Expired data will be invalidated and blocked from being stored and nodes will periodically scan their hash table data to purge any expired data, reducing the presence of the data and eventually removing the data permanently from the DHT network.
 
 
