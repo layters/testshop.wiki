@@ -93,6 +93,11 @@ Currently, clearnet IP addresses are being used but once i2pd SAMv3 integration 
 It is also safe to run a seednode as seednodes will be anonymized with i2p addresses and seednodes do not participate in message forwarding nor data storing. Instead they act as entry points for new nodes joining the network. Seed nodes will store i2p addresses in order to recovery after experiencing an outage or other technical issues.
 
 
+### Data removal
+It is impossible to remove data from the neroshop DHT network unless the data was originally created with a **fixed** expiration date. Data such as listings can only have its quantity reduced to zero.
+Expired data will be invalidated and blocked from being stored and nodes will periodically scan their hash table data to purge any expired data, reducing the presence of the data and eventually removing the data permanently from the DHT network.
+
+
 ### Running a public node
 To run a public node, you must include the `--public` flag when starting the daemon:
 ```
