@@ -5,6 +5,7 @@ For developers
 
 * [Development team](Development-team)
 * [Coding guidelines](Coding-guidelines)
+* [Network specifications](https://github.com/layters/specs)
 
 For everyone
 --------------
