@@ -166,3 +166,16 @@ Finally, we generate an AppImage from the AppDir:
 ### References
 https://docs.appimage.org/packaging-guide/from-source/native-binaries.html
 
+
+
+# Porting to mobile
+## Why mobile?
+Most of the world, especially the third world uses mobile devices on a daily basis, not desktop or laptop computers. To target this demographic of users means gaining 98% of potential users which is why I want to prioritize mobile devices (specifically Android) first.
+
+# Plan to port to mobile
+From what I know, monero-cpp is what is ported to monero-javascript/monero-ts so we could ask woodser for more information on that.
+
+At least 80% of neroshop's dependencies are bundled as submodules, built from source then linked to statically with OpenSSL, Qt/QML, and monero dependencies as the 20% of neroshop dependencies that are installed manually and linked to dynamically.
+I dunno for sure but I think the fact that neroshop depends on fewer shared libraries will make it easier to port.
+
+i2pd also has an android port which can be found [here](https://github.com/PurpleI2P/i2pd-android). There is also instructions on [how to build i2pd on Android](https://i2pd.readthedocs.io/en/latest/devs/building/android/).
