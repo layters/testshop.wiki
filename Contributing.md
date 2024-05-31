@@ -171,9 +171,10 @@ https://docs.appimage.org/packaging-guide/from-source/native-binaries.html
 # Porting to mobile
 ## Why mobile?
 Most of the world, especially the third world uses mobile devices on a daily basis, not desktop or laptop computers. To target this demographic of users means gaining 98% of potential users which is why I want to prioritize mobile devices (specifically Android) first.
+If we ever manage to port neroshop to Web then it will be easy to port to mobile. The overall end goal is to add support for mobile devices.
 
 # Plan to port to mobile
-From what I know, monero-cpp is what is ported to monero-javascript/monero-ts so we could ask woodser for more information on that.
+From what I know, [monero-cpp](https://github.com/monero-ecosystem/monero-cpp) is compiled to monero-javascript (monero-ts) so we could ask woodser for more information on how to do the same with neroshop.
 
 At least 80% of neroshop's dependencies are bundled as submodules, built from source then linked to statically with OpenSSL, Qt/QML, and monero dependencies as the 20% of neroshop dependencies that are installed manually and linked to dynamically.
 I dunno for sure but I think the fact that neroshop depends on fewer shared libraries will make it easier to port.
