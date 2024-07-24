@@ -1,11 +1,11 @@
 ### What is neroshop
-Neroshop is an experiment that aims to develop a fully and truly decentralized peer-to-peer marketplace where the base cryptocurrency(cies) used for transactions are private by default, meaning fungible and untraceable. Peers in the network can list products and services that they wish to sell and buyers can purchase from a listing using a built-in multisignature wallet escrow feature. What makes neroshop decentralized is that there are no central points of failure and each node in the network stores a portion of the database.
+Neroshop is an experiment that aims to develop a **fully** and truly decentralized peer-to-peer marketplace where the base cryptocurrency(cies) used for transactions are **private by default**, meaning fungible and untraceable. Peers in the network can list products and services that they wish to sell and buyers can purchase from a listing using a built-in multisignature wallet escrow feature. What makes neroshop decentralized is that there are no central points of failure and each node in the network stores a portion of the database.
 
 ### How is neroshop different from Bisq?
 Bisq is a `decentralized exchange` for trading between cryptocurrencies and fiats while Neroshop is a `decentralized marketplace` for buying and selling either goods or services using the [`Monero`](https://www.getmonero.org/) cryptocurrency.
 
 ### What makes neroshop different from other decentralized marketplaces such as OpenBazaar?
-Neroshop is uncensorable and aims to be a marketplace where both "illicit" and non-illicit products can be listed. This is what makes it a true free market and why it often attracts DNM (dark net market) users who seek refuge from DNMs that have either shutdown, exit-scammed or been taken down by government entities to the platform.
+Neroshop is uncensorable and tries to be a marketplace where both "illicit" and non-illicit products can be listed. This is what makes it a true free market and why it often attracts DNM (dark net market) users who seek refuge from DNMs that have either shutdown, exit-scammed or been taken down by government entities to the platform.
 
 ### What payment options are supported?
 Neroshop will support 3 types of payment options:
