@@ -52,6 +52,9 @@ _Header files should be included in the particular order (__This won't be enforc
 - Namespaces must be `lowercase` and namespaces containing separate words should be separated using
 an underscore `_`.
 
+## Macros
+Pretty much all macros are defined in [`src/neroshop_config.hpp`](https://github.com/layters/testshop/blob/main/src/neroshop_config.hpp).
+
 ## Indentation
 `4` spaces for each line of code. No tabs allowed.
 
