@@ -17,21 +17,23 @@ Neroshop will support 3 types of payment options:
 The basic principals that we follow for this project are: privacy-first, free market principals, and finally, ease-of-use.
 
 ### Will neroshop support other cryptocurrencies besides Monero?
-We are looking to support other cryptocurrencies, specifically cryptocurrencies that are proven to be `private by default`. Other cryptocurrencies that the creator of this project has considered supporting are [`Wownero`](https://wownero.org/). I am willing to support Bitcoin as well, but only on the condition that developers work with me on the project. It might be easier to fork the project to support coins like Bitcoin and Wownero.
+We are looking to support other cryptocurrencies, specifically cryptocurrencies that are proven to be `private by default`. Other cryptocurrencies that the creator of this project has considered supporting are [`Wownero`](https://wownero.org/) and [`Zano`](https://zano.org/). It might be easier to fork the project to support coins like Bitcoin and Wownero.
 
 
 ### How will neroshop deal with illicit listings such as CSAM (child sexual abuse material)?
 Because neroshop is decentralized and censorship-resistant, illegal listings such as CSAM cannot be censored. In order to combat this issue, neroshop hides illicit listings by default. This can only be turned on manually but not from within the GUI application itself. Though this is ineffective in preventing CSAM from being listed, it is better than nothing.
 
 Very soon, peers will be able to blacklist certain nodes' b32.i2p addresses and in the near future, users will also have the ability to block certain listings from being displayed.
+There may also be a "flag" feature where users can warn other users about dangerous listings.
 
 And no, I won't be implementing any bond-burn mechanism for CSAM because it will affect even innocent sellers and make them a target for the feds (who surely have the resources) to take down their listings. There are other better solutions that I will definitely look at to combat this issue without having to censor any listing.
 I don't want to see any CSAM listings either, but this idea goes against the whole point of neroshop being an **uncensorable** free market. To even propose an idea such as this, is just bizarre and proves to me that you are certainly part of the "think about the children" crowd or you're probably a fed agent trying to sabotage the project.
 
 ### How can I contribute to neroshop if I don't know C or C++?
 - Even if you don't know how to code in C++, you can contribute by building the project and testing it to find any bugs or vulnerabilities within the program and reporting back to us. This can help us to fix the bugs and improve the code.
+-  Suggest features that you would like to be added and give us any further suggestions on how we can improve the user experience.
 - You can also support the project by donating, but sharing this project with others or helping us find experienced developers would be even more helpful than donating.
-- If you are a web developer, you can help us [develop](https://github.com/larteyoh/neroshop-site) our [website](https://neroshop.org) and help us host local servers like Gitea, a Monero node or even a neroshop node on our subdomains. In fact, we are looking for a trusted website admin to look after our website.
+- If you are a web developer, you can help us [develop](https://github.com/larteyoh/neroshop-site) our [website](https://neroshop.org) and help us host local servers like Gitea, a Monero node or even a neroshop node on our subdomains. In fact, we are **desparately** looking for a trusted website admin to look after our website.
 - Lastly, you can contribute to this project by sharing ideas and code (in any language) that could help us further improve the quality and functionality of our codebase.
 
 ### How will my privacy be protected when using neroshop?
@@ -51,7 +53,7 @@ In the near future, a new feature is expected to be introduced where users with 
 
 
 ### What motivates you to keep going?
-1. The fact that there is a hidden force or group of entities as well as a legalized mafia with a monopoly on violence who want to create a world of total surveillance and control with their CBDCs (Central Bank Digital Currencies).
+1. The fact that there is a hidden force or group of entities as well as a legalized mafia with a monopoly on violence who want to create a world of total surveillance and control with their CBDCs (Central Bank Digital Currencies). I also strongly believe that sales taxes (including GST/VAT) and all other forms of taxation are total scams and are not necessary in a free world.
 
 Complaining about it would not solve anything. The only solution is to create an alternative system or parallel economy where humanity can be free from such atrocities.
 
