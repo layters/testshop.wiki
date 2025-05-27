@@ -30,7 +30,7 @@ The GUI should automatically detect whether the daemon is running in the backgro
 
 To run the RPC server, use the following command:
 ```
-./neromon --enable-rpc
+./neroshopd --enable-rpc
 ```
 
 Then you can open a browser and test the RPC network by typing `http://127.0.0.1:50882` in the address bar.
@@ -43,7 +43,7 @@ A JSON-RPC error response should appear.
 
 To run the IPC server normally, use the following command:
 ```
-./neromon
+./neroshopd
 ```
 This should start up the IPC server. Then you can proceed to launch `neroshop-console`, which will act as the client and then send a `get` request to the IPC server:
 ```
@@ -57,8 +57,10 @@ From there, you should receive a response back from the server.
 
 ## Testing DHT
 
+> This only applies to pre-SAMv3 integrated neroshop:
+
 If you would like to stress test the network locally, you must add localhost to the list of seed nodes found in [src/neroshop_config.hpp](https://github.com/layters/testshop/blob/main/src/neroshop_config.hpp#L116) like this: `{"127.0.0.1", NEROSHOP_P2P_DEFAULT_PORT}` and then rebuild the project to apply the changes.
-After that, you can spawn multiple instances of `neromon`. The first instance will of course be assigned the role of a seed node.
+After that, you can spawn multiple instances of `neroshopd`. The first instance will of course be assigned the role of a seed node.
 The GUI will only connect to a random non-hardcoded daemon instance. You may create listings, send messages, and terminate daemon instances. As long as at least one daemon instance has the data stored in its own hash table, the data can be fetched.
 
 
@@ -70,7 +72,7 @@ To use the GUI or CLI, a seed node operator must run a second daemon instance.
 ### Dynamic bootstrapping
 To start the network, you must run your node as a bootstrap node (assuming your node's IP is not hard-coded into the software):
 ```
-./neromon --bootstrap
+./neroshopd --bootstrap
 ```
 This lets the initial seed nodes and regular nodes know that you want to identify your node as a bootstrap node.
 
@@ -89,9 +91,9 @@ A hardcoded seed node cannot join the network. Instead they create or "start the
 When a seed node dies due to an outage or other issue, its network becomes isolated from the wider network and its connected nodes become unreachable. The moment the seed node comes back online, it will attempt to rebuild its routing table to re-connect with the isolated nodes that it once lost so that when new nodes join the network through the seed node, it can share its routing table with the newly joined nodes.
 
 ### Privacy of nodes
-Currently, clearnet IP addresses are being used but once i2pd SAMv3 integration is completed, all nodes (both seednodes and regular nodes) will be identified with eepsite addresses (i2p addresses), which will protect users' location and allow peers to remain anonymous.
+Currently, clearnet IP addresses are being used but once i2p SAMv3 integration is completed, all nodes (both seednodes and regular nodes) will be identified with eepsite addresses (i2p addresses), which will protect users' location and allow peers to remain anonymous.
 
-It is also safe to run a seednode as seednodes will be anonymized with i2p addresses and seednodes do not participate in message forwarding nor data storing. Instead they act as entry points for new nodes joining the network. Seed nodes will store i2p addresses in order to recovery after experiencing an outage or other technical issues.
+It is also safe to run a seednode as seednodes will be anonymized with i2p addresses and seednodes do not participate in message forwarding nor data storing. Instead they act as entry points for new nodes joining the network. Seed nodes will store i2p addresses on disk, in order to recovery after experiencing an outage or other technical issues.
 
 
 ### Data removal
@@ -102,7 +104,7 @@ Expired data will be invalidated and blocked from being stored and nodes will pe
 ### Running a public node
 To run a public node, you must include the `--public` flag when starting the daemon:
 ```
-./neromon --public
+./neroshopd --public
 ```
 
 **Be sure that port forwarding is enabled on your machine in order for other nodes to find your node on port `50881`.**
@@ -133,32 +135,32 @@ Now we can build neroshop in preparation for the AppImage generation:
 ```sh
 # configure build system
 # the flags below are the bare minimum that is needed, the app might define additional variables that might have to be set
-cmake .. -DCMAKE_INSTALL_PREFIX=/usr -DNEROSHOP_BUILD_CLI=1
+cmake .. -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release -DNEROSHOP_BUILD_CLI=1
  
 # build the application on all CPU cores
 make -j$(nproc)
  
 # now "install" resources into future AppDir
-make install DESTDIR=neromon.AppDir
+make install DESTDIR=neroshopd.AppDir
 make install DESTDIR=neroshop.AppDir
 make install DESTDIR=neroshop-console.AppDir
 
 # remove all excess/unnecessary files
-sudo rm 'neromon.AppDir/usr/bin/neroshop' 'neromon.AppDir/usr/bin/neroshop-console' 'neromon.AppDir/usr/share/applications/neroshop.desktop' 'neromon.AppDir/usr/share/applications/neroshop-console.desktop'
-sudo rm 'neroshop.AppDir/usr/bin/neromon' 'neroshop.AppDir/usr/bin/neroshop-console' 'neroshop.AppDir/usr/share/applications/neromon.desktop' 'neroshop.AppDir/usr/share/applications/neroshop-console.desktop'
-sudo rm 'neroshop-console.AppDir/usr/bin/neromon' 'neroshop-console.AppDir/usr/bin/neroshop' 'neroshop-console.AppDir/usr/share/applications/neromon.desktop' 'neroshop-console.AppDir/usr/share/applications/neroshop.desktop'
+sudo rm 'neroshopd.AppDir/usr/bin/neroshop' 'neroshopd.AppDir/usr/bin/neroshop-console' 'neroshopd.AppDir/usr/share/applications/neroshop.desktop' 'neroshopd.AppDir/usr/share/applications/neroshop-console.desktop'
+sudo rm 'neroshop.AppDir/usr/bin/neroshopd' 'neroshop.AppDir/usr/bin/neroshop-console' 'neroshop.AppDir/usr/share/applications/neroshopd.desktop' 'neroshop.AppDir/usr/share/applications/neroshop-console.desktop'
+sudo rm 'neroshop-console.AppDir/usr/bin/neroshopd' 'neroshop-console.AppDir/usr/bin/neroshop' 'neroshop-console.AppDir/usr/share/applications/neroshopd.desktop' 'neroshop-console.AppDir/usr/share/applications/neroshop.desktop'
 ```
 
 Run the following command to copy the required shared libraries to AppDir:
 ```sh
-./linuxdeploy-static-x86_64.AppImage --appdir ./neromon.AppDir --desktop-file=../assets/neromon.desktop
+./linuxdeploy-static-x86_64.AppImage --appdir ./neroshopd.AppDir --desktop-file=../assets/neroshopd.desktop
 ./linuxdeploy-static-x86_64.AppImage --appdir ./neroshop.AppDir --desktop-file=../assets/neroshop.desktop
 ./linuxdeploy-static-x86_64.AppImage --appdir ./neroshop-console.AppDir --desktop-file=../assets/neroshop-console.desktop
 ```
 
 Finally, we generate an AppImage from the AppDir:
 ```sh
-./appimagetool-x86_64.AppImage neromon.AppDir neromon.AppImage
+./appimagetool-x86_64.AppImage neroshopd.AppDir neroshopd.AppImage
 ./appimagetool-x86_64.AppImage neroshop.AppDir neroshop.AppImage
 ./appimagetool-x86_64.AppImage neroshop-console.AppDir neroshop-console.AppImage
 ```
