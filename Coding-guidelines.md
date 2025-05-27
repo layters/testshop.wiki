@@ -58,6 +58,39 @@ Pretty much all macros are defined in [`src/neroshop_config.hpp`](https://github
 ## Indentation
 `4` spaces for each line of code. No tabs allowed.
 
+
+
+## Changing parts of the code
+**version changes**:
+
+```
+only change these parts of a version under the following circumstances:
+
+major - when there are many breaking changes that may not be backwards compatible
+minor - when a new feature (e.g. new function) is added
+patch - when a bug is fixed in existing function(s)
+```
+
+- src/core/version.hpp
+- CMakeLists.txt: `line 7,8,9` 
+- meson.build: `line 1`
+
+
+
+**wallet type changes**:
+
+- src/core/wallet/wallet.cpp: `line 19`
+- src/core/protocol/p2p/node.cpp: @ `verify()` function
+
+
+
+**default restore height changes**:
+
+- src/core/wallet/wallet.cpp
+- qml/pages/MainPage.qml
+
+
+
 ## Reminder
 Files from `console`, `daemon`, and `gui` can all depend on files from `core` but `core` must never depend on either of them.
 
