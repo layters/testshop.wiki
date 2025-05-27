@@ -2,13 +2,14 @@
 The neroshop code base is divided into 4 parts for flexibility, readability and just keeping the code organized.
 - [`console`](https://github.com/larteyoh/testshop/tree/main/src/console): contains the code for the neroshop command line interface (CLI), also known as `neroshop-console`
 - [`core`](https://github.com/larteyoh/testshop/tree/main/src/core): contains the core functionality of neroshop
-- [`daemon`](https://github.com/larteyoh/testshop/tree/main/src/daemon): contains the code for the neroshop daemon executable, also known as `neromon`
+- [`daemon`](https://github.com/larteyoh/testshop/tree/main/src/daemon): contains the code for the neroshop daemon executable, also known as `neroshopd`
 - [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui): contains the code that interfaces with [`QML`](https://github.com/larteyoh/testshop/tree/main/qml), a JavaScript-like language through the `Qt` C++ library and interacts with the GUI.
 
 The `core` directory is also divided into sections:
-- [`.`](https://github.com/larteyoh/testshop/tree/main/src/core/): the root directory which contains marketplace-specific code that have to do with products, listings, orders, etc.
+- [`.`](https://github.com/larteyoh/testshop/tree/main/src/core/): the root directory
 - [`crypto`](https://github.com/larteyoh/testshop/tree/main/src/core/crypto): contains cryptographic algorithms such as SHA-256 hash functions and public-key encryption algorithms like RSA.
 - [`database`](https://github.com/larteyoh/testshop/tree/main/src/core/database): contains code for specific databases such as sqlite3 or lmdb
+- [`market`](https://github.com/larteyoh/testshop/tree/main/src/core/market): contains marketplace-specific code that have to do with products, listings, orders, etc.
 - [`network`](https://github.com/larteyoh/testshop/tree/main/src/core/network): contains code for privacy networks such as Tor and i2p.
 - [`price`](https://github.com/larteyoh/testshop/tree/main/src/core/price): contains APIs from several cryptocurrency price aggregators and cryptocurrency exchanges used for fetching currency prices.
 - [`protocol`](https://github.com/larteyoh/testshop/tree/main/src/core/protocol): contains code for certain types of protocols
