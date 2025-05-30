@@ -92,6 +92,13 @@ patch - when a bug is fixed in existing function(s)
 
 
 
+## Branches
+- [**main**](https://github.com/layters/testshop/tree/main): The main branch in which `STABLE` releases are derived from
+- [**backup**](https://github.com/layters/testshop/tree/backup): The development branch that the main branch merges pull requests from
+- [**clearnet**](https://github.com/layters/testshop/tree/clearnet): The preserved clearnet version of neroshop
+
+
+
 ## Reminder
 Files from `console`, `daemon`, and `gui` can all depend on files from `core` but `core` must never depend on either of them.
 
