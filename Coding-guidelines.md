@@ -1,22 +1,32 @@
 ## Overview
-The neroshop code base is divided into 4 parts for flexibility, readability and just keeping the code organized.
-- [`console`](https://github.com/larteyoh/testshop/tree/main/src/console): contains the code for the neroshop command line interface (CLI), also known as `neroshop-console`
-- [`core`](https://github.com/larteyoh/testshop/tree/main/src/core): contains the core functionality of neroshop
-- [`daemon`](https://github.com/larteyoh/testshop/tree/main/src/daemon): contains the code for the neroshop daemon executable, also known as `neroshopd`
-- [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui): contains the code that interfaces with [`QML`](https://github.com/larteyoh/testshop/tree/main/qml), a JavaScript-like language through the `Qt` C++ library and interacts with the GUI.
 
-The `core` directory is also divided into sections:
-- [`.`](https://github.com/larteyoh/testshop/tree/main/src/core/): the root directory
-- [`crypto`](https://github.com/larteyoh/testshop/tree/main/src/core/crypto): contains cryptographic algorithms such as SHA-256 hash functions and public-key encryption algorithms like RSA.
-- [`database`](https://github.com/larteyoh/testshop/tree/main/src/core/database): contains code for specific databases such as sqlite3 or lmdb
-- [`market`](https://github.com/larteyoh/testshop/tree/main/src/core/market): contains marketplace-specific code that have to do with products, listings, orders, etc.
-- [`network`](https://github.com/larteyoh/testshop/tree/main/src/core/network): contains code for privacy networks such as Tor and i2p.
-- [`price`](https://github.com/larteyoh/testshop/tree/main/src/core/price): contains APIs from several cryptocurrency price aggregators and cryptocurrency exchanges used for fetching currency prices.
-- [`protocol`](https://github.com/larteyoh/testshop/tree/main/src/core/protocol): contains code for certain types of protocols
-- [`tools`](https://github.com/larteyoh/testshop/tree/main/src/core/tools): contains helper and utility code
-- [`wallet`](https://github.com/larteyoh/testshop/tree/main/src/core/wallet): contains the different kinds of blockchain wallets supported by neroshop
+### Branches
+- [**main**](https://github.com/layters/testshop/tree/main): The main branch in which releases are derived from
+- [**backup**](https://github.com/layters/testshop/tree/backup): The development branch that the main branch merges pull requests from
+- [**clearnet**](https://github.com/layters/testshop/tree/clearnet): The preserved clearnet version of neroshop
 
-The entire source code can be found in the [`src/`](https://github.com/larteyoh/testshop/tree/main/src) folder and the code for the user interface can be found in the [`qml/`](https://github.com/larteyoh/testshop/tree/main/qml) folder.
+
+### Folder Structure
+```text
+neroshop/
+└── src/
+    ├── console/            # Neroshop command line interface (neroshop-console)
+    ├── core/               # Core functionality of Neroshop
+    │   ├── crypto/         # Cryptographic algorithms (SHA-256, RSA, etc.)
+    │   ├── database/       # Database-specific code (sqlite3, lmdb)
+    │   ├── market/         # Marketplace-specific code (products, listings, orders)
+    │   ├── network/        # Privacy networks (Tor, I2P)
+    │   ├── price/          # Cryptocurrency price APIs and exchanges
+    │   ├── protocol/       # Protocol implementations
+    │   ├── tools/          # Helper and utility code
+    │   ├── wallet/         # Blockchain wallet implementations
+    │   └── (root files)    # Core root directory files
+    ├── daemon/             # Neroshop daemon executable (neroshopd)
+    └── gui/                # GUI code interfacing with QML and Qt C++
+└── qml/                    # User interface code (QML files)
+```
+
+
 
 ## Naming conventions
 ### Naming conventions - snake_case vs camelCase
@@ -89,13 +99,6 @@ patch - when a bug is fixed in existing function(s)
 
 - src/core/wallet/wallet.cpp
 - qml/pages/MainPage.qml
-
-
-
-## Branches
-- [**main**](https://github.com/layters/testshop/tree/main): The main branch in which `STABLE` releases are derived from
-- [**backup**](https://github.com/layters/testshop/tree/backup): The development branch that the main branch merges pull requests from
-- [**clearnet**](https://github.com/layters/testshop/tree/clearnet): The preserved clearnet version of neroshop
 
 
 
