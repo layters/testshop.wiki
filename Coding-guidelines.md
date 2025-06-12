@@ -14,7 +14,7 @@ neroshop/
     ├── core/               # Core functionality of Neroshop
     │   ├── crypto/         # Cryptographic algorithms (SHA-256, RSA, etc.)
     │   ├── database/       # Database-specific code (sqlite3, lmdb)
-    │   ├── market/         # Marketplace-specific code (products, listings, orders)
+    │   ├── market/         # Marketplace-specific code (listings, cart, orders)
     │   ├── network/        # Privacy networks (Tor, I2P)
     │   ├── price/          # Cryptocurrency price APIs and exchanges
     │   ├── protocol/       # Protocol implementations
@@ -22,22 +22,22 @@ neroshop/
     │   ├── wallet/         # Blockchain wallet implementations
     │   └── (root files)    # Core root directory files
     ├── daemon/             # Neroshop daemon executable (neroshopd)
-    └── gui/                # GUI code interfacing with QML and Qt C++
+    └── gui/                # GUI code interfacing with QML and Qt (C++)
 └── qml/                    # User interface code (QML files)
 ```
 
 
 
 ## Naming conventions
-### Naming conventions - snake_case vs camelCase
+### Naming conventions - snake_case vs camelCase vs PascalCase
 You may use `snake_case` any where in the code but `camelCase` is only allowed in the [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui) and [`qml`](https://github.com/larteyoh/testshop/tree/main/qml) code.
-Variable names should also be in `snake_case` form though it is not required in the `gui` and `qml` portion of the codebase.
+Variable names should also be in `snake_case` form though it is not required in the `gui` and `qml` portion of the codebase. `Class` names must always be in `PascalCase` form.
 
 ### Naming conventions - files
 File names should be lowercase and file names containing separate words should be separated using
 an underscore `_`.
 
-All `cpp` files should have a header file, with files containing a `main` function being the `exception` to the rule. Headers do not need their own `cpp` files.
+All `cpp` files should have a header file, with files containing a `main()` function being the **exception** to the rule. Headers do not need their own `cpp` files.
 
 ## Include order and placement
 
@@ -58,7 +58,7 @@ _Header files should be included in the particular order (__This won't be enforc
     4. system headers (with C system headers being first and C++ system headers being last)
 ```
 
-## Namespace usages
+## Namespaces
 - Never use `using namespace std;` as naming conflictions could occur. Use `std::` instead. This applies to all namespaces.
 - Namespaces must be `lowercase` and namespaces containing separate words should be separated using
 an underscore `_`.
@@ -112,4 +112,4 @@ Pretty much all configuration parameters (e.g. macros, constants, etc.) are defi
 ## Reminder
 Files from `console`, `daemon`, and `gui` can all depend on files from `core` but `core` must never depend on either of them.
 
-Most importantly, `core` MUST NOT depend on `Qt` as it is intended to be solely used for the user interface and the GUI library can be replaced at anytime.
+Most importantly, `core` MUST NOT depend on `Qt` as it is intended to be solely used within the user interface code (`gui`) and the GUI library can be replaced at anytime.
