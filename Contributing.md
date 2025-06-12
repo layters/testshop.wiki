@@ -18,11 +18,11 @@ To run the GUI application, use the following command:
 ```
 ./neroshop
 ```
-By default, the GUI runs the daemon in a separate detached process so there's no need to worry about that unless you're using `neroshop-console`, but if you really need to observe what is going on behind the scenes in a separate terminal, you can still launch the daemon from within the terminal before launching the GUI application.
+By default, the GUI runs the daemon in a separate detached process so there's no need to worry about that unless you're using `neroshop-console`, but it is recommended to run the daemon in a separate terminal before launching the GUI application for the sake of "separation of concerns" (makes it easier to debug).
 
-The GUI should automatically detect whether the daemon is running in the background or not.
+The GUI should automatically detect whether the daemon is running in the background or not, in case you choose to launch the daemon from a separate terminal.
 
-**Both `neroshop` and `neroshop-console` cannot be opened simultaneously as the IPC server only accepts a single client connection at a time.**
+_**Both `neroshop` and `neroshop-console` cannot be opened simultaneously as the local IPC server only accepts a single client connection at a time.**_
 
 
 
@@ -45,7 +45,7 @@ To run the IPC server normally, use the following command:
 ```
 ./neroshopd
 ```
-This should start up the IPC server. Then you can proceed to launch `neroshop-console`, which will act as the client and then send a `get` request to the IPC server:
+This should start up the local IPC server. Then you can proceed to launch `neroshop-console`, which will act as the client and then send a `get` request to the IPC server:
 ```
 ./neroshop-console
 > get status
