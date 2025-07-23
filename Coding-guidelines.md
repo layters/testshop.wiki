@@ -3,7 +3,6 @@
 ### Branches
 - [**main**](https://github.com/layters/testshop/tree/main): The main branch in which releases are derived from
 - [**backup**](https://github.com/layters/testshop/tree/backup): The development branch that the main branch merges pull requests from
-- [**clearnet**](https://github.com/layters/testshop/tree/clearnet): The preserved clearnet version of neroshop
 
 
 ### Folder Structure
@@ -22,7 +21,7 @@ neroshop/
     │   ├── wallet/         # Blockchain wallet implementations
     │   └── (root files)    # Core root directory files
     ├── daemon/             # Neroshop daemon executable (neroshopd)
-    └── gui/                # GUI code interfacing with QML and Qt (C++)
+    └── gui/                # GUI code interfacing with QML and C++
 └── qml/                    # User interface code (QML files)
 ```
 
