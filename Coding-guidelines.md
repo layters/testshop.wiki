@@ -23,6 +23,10 @@ neroshop/
     ├── daemon/             # Neroshop daemon executable (neroshopd)
     └── gui/                # GUI code interfacing with QML and C++
 └── qml/                    # User interface code (QML files)
+└── external/               # Third-party libraries
+└── assets/                 # Resources (app icons, images, fonts, shaders, etc.)
+└── tests/                  # Unit tests (usually broken due to having low priority)
+└── qml.qrc                 # QML Resource file embedded in the GUI
 ```
 
 
@@ -85,7 +89,7 @@ patch - when a bug is fixed in existing function(s)
 
 
 
-**wallet type changes**:
+**wallet network type changes**:
 
 - src/core/wallet/wallet.cpp: `line 19`
 - src/core/protocol/p2p/node.cpp: @ `verify()` function
