@@ -19,11 +19,12 @@ To run the GUI application, use the following command:
 ```
 ./neroshop
 ```
-By default, the GUI runs the daemon in a separate detached process so there's no need to worry about that unless you're using `neroshop-console`, but it is recommended to run the daemon in a separate terminal before launching the GUI application for the sake of "separation of concerns" (makes it easier to debug).
+By default, the GUI runs the daemon in a separate detached process so there's no need to worry about that unless you're using the CLI (`neroshop-console`), but it is recommended to run the daemon in a separate terminal before launching the GUI application for the sake of "separation of concerns" (makes it easier to debug).
 
 The GUI should automatically detect whether the daemon is running in the background or not, in case you choose to launch the daemon from a separate terminal.
 
-_**Both `neroshop` and `neroshop-console` cannot be opened simultaneously as the local IPC server only accepts a single client connection at a time.**_
+> [!Note]
+> _**Both `neroshop` and `neroshop-console` cannot be opened simultaneously as the local IPC server only accepts a single client connection at a time.**_
 
 
 
@@ -183,3 +184,40 @@ At least 80% of neroshop's dependencies are bundled as submodules, built from so
 I dunno for sure but I think the fact that neroshop depends on fewer shared libraries will make it easier to port.
 
 i2pd also has an android port which can be found [here](https://github.com/PurpleI2P/i2pd-android). There is also instructions on [how to build i2pd on Android](https://i2pd.readthedocs.io/en/latest/devs/building/android/).
+
+
+
+# Policy Statements
+
+## Promotion & Advertising
+
+- This project is not actively advertised by the maintainer.
+- If you would like to promote or share this project, you are welcome to do so on your own discretion.
+
+## Feature Requests
+
+- To request a new feature, please submit an issue on the GitHub repository.
+- Make sure to provide a clear description of the feature and the problem it solves.
+- Before submitting, please check if a similar request already exists to avoid duplicates.
+
+## Bug Reports
+
+- Bugs should also be reported as GitHub issues.
+- Please include steps to reproduce, expected behavior, and actual behavior.
+
+## Pull Requests
+
+- Pull requests are welcome!
+- Please follow the project's coding style and test your changes before submitting.
+- Include a description of the change and link to any related issues.
+
+## Code of Conduct
+
+- Be respectful and considerate in all interactions.
+- Maintain a welcoming and inclusive environment.
+
+Thank you for helping improve the project!
+
+---
+
+*This document may be updated as the project evolves.*
