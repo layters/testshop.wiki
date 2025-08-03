@@ -59,24 +59,20 @@ From there, you should receive a response back from the server.
 
 ## Testing DHT
 
-> This only applies to pre-SAMv3 integrated neroshop:
-
-If you would like to stress test the network locally, you must add localhost to the list of seed nodes found in [src/neroshop_config.hpp](https://github.com/layters/testshop/blob/main/src/neroshop_config.hpp#L116) like this: `{"127.0.0.1", NEROSHOP_P2P_DEFAULT_PORT}` and then rebuild the project to apply the changes.
-After that, you can spawn multiple instances of `neroshopd`. The first instance will of course be assigned the role of a seed node.
+If you would like to stress test the network locally, you can add your own seednode to `src/neroshop_config.hpp` and re-build the app from source or use existing hardcoded seednodes' private keys which can be found in: `contrib/seednode` if you are unable to build the project from source.
+The anonymous network can be manually set with the command: 
+```bash
+./neroshopd network="i2p"
+# or
+./neroshopd network="tor"
+```
+After that, you can spawn multiple instances of `neroshopd`. The first instance, of course must be the hardcoded seed node. 
 The GUI will only connect to a random non-hardcoded daemon instance. You may create listings, send messages, and terminate daemon instances. As long as at least one daemon instance has the data stored in its own hash table, the data can be fetched.
 
 
 ### Running a (hardcoded) seed node
-It is **highly** recommended to run seed nodes in their own separate terminal from the GUI or CLI terminal. Seed nodes cannot interact with the GUI or CLI clients through the IPC server. Only regular nodes can interact with the GUI and CLI clients. 
+It is **highly** recommended to run seed nodes in their own separate terminal from the GUI or CLI terminal. Seed nodes that are hardcoded cannot interact with the GUI or CLI clients through the IPC server. Only regular and non-hardcoded nodes can interact with the GUI and CLI clients. 
 To use the GUI or CLI, a seed node operator must run a second daemon instance.
-
-
-### Dynamic bootstrapping
-To start the network, you must run your node as a bootstrap node (assuming your node's IP is not hard-coded into the software):
-```
-./neroshopd --bootstrap
-```
-This lets the initial seed nodes and regular nodes know that you want to identify your node as a bootstrap node.
 
 
 ### The joining process
@@ -90,16 +86,16 @@ The is what is called the `join` process and it will be how all nodes join the n
 ### Seed node recovery
 When a node "joins" the network, it connects to a few or several hardcoded seed nodes.
 A hardcoded seed node cannot join the network. Instead they create or "start the network".
-When a seed node dies due to an outage or other issue, its network becomes isolated from the wider network and its connected nodes become unreachable. The moment the seed node comes back online, it will attempt to rebuild its routing table to re-connect with the isolated nodes that it once lost so that when new nodes join the network through the seed node, it can share its routing table with the newly joined nodes.
+When a seed node dies due to an outage or other issue, its network becomes isolated from the wider network and its connected nodes become unreachable. The moment the seed node comes back online, it will attempt to rebuild its routing table by contacting the isolated nodes that it once lost so that when new nodes join the network through the seed node, it can share its recovered routing table with the newly joined nodes.
 
 ### Privacy of nodes
-Currently, clearnet IP addresses are being used but once i2p SAMv3 integration is completed, all nodes (both seednodes and regular nodes) will be identified with eepsite addresses (i2p addresses), which will protect users' location and allow peers to remain anonymous.
+All nodes (both seednodes and regular nodes) are identified by their eepsite addresses (i2p addresses) or onion addresses (tor addresses), depending on the selected anonymous overlay network. This is to protect users' location and allow peers to remain anonymous.
 
 It is also safe to run a seednode as seednodes will be anonymized with i2p addresses and seednodes do not participate in message forwarding nor data storing. Instead they act as entry points for new nodes joining the network. Seed nodes will store i2p addresses on disk, in order to recovery after experiencing an outage or other technical issues.
 
 
 ### Data removal
-It is impossible to remove data from the neroshop DHT network unless the data was originally created with a **fixed** expiration date. Data such as listings can only have its quantity reduced to zero if they did not originally have an expiration date.
+It is impossible to remove data from the neroshop DHT network unless the data was originally created with a **fixed** expiration date. Data such as listings are never published to the network so that is is easier to modify them.
 Expired data will be invalidated and blocked from being stored and nodes will periodically scan their hash table data to purge any expired data, reducing the presence of the data and eventually removing the data permanently from the DHT network.
 
 
