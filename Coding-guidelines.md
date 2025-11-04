@@ -34,7 +34,7 @@ neroshop/
 ## Naming conventions
 ### Naming conventions - snake_case vs camelCase vs PascalCase
 You may use `snake_case` any where in the code but `camelCase` is only allowed in the [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui) and [`qml`](https://github.com/larteyoh/testshop/tree/main/qml) code.
-Variable names should also be in `snake_case` form though it is not required in the `gui` and `qml` portion of the codebase. `Class` names must always be in `PascalCase` form.
+Variable names should also be in `snake_case` form though it is not required in the `gui` and `qml` portion of the codebase. `class` and `struct` names must always be in `PascalCase` form.
 
 ### Naming conventions - files
 File names should be lowercase and file names containing separate words should be separated using
