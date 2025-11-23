@@ -2,7 +2,6 @@
 
 ### Branches
 - [**main**](https://github.com/layters/testshop/tree/main): The main branch in which releases are derived from
-- [**backup**](https://github.com/layters/testshop/tree/backup): The development branch that the main branch merges pull requests from
 
 
 ### Folder Structure
