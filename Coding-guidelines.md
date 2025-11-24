@@ -20,34 +20,36 @@ neroshop/
     │   ├── wallet/         # Blockchain wallet implementations
     │   └── (root files)    # Core root directory files
     ├── daemon/             # Neroshop daemon executable (neroshopd)
-    └── gui/                # GUI code interfacing with QML and C++
+    └── gui/                # GUI code interfacing with QML and C++ (neroshop)
 └── qml/                    # User interface code (QML files)
-└── external/               # Third-party libraries
+└── external/               # Third-party libraries A.K.A "dependencies"
 └── assets/                 # Resources (app icons, images, fonts, shaders, etc.)
 └── tests/                  # Unit tests (usually broken due to having low priority)
 └── qml.qrc                 # QML Resource file embedded in the GUI
+└── proto/                  # Protobuf (.proto) files
 ```
 
 
 
 ## Naming conventions
 ### Naming conventions - snake_case vs camelCase vs PascalCase
-You may use `snake_case` any where in the code but `camelCase` is only allowed in the [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui) and [`qml`](https://github.com/larteyoh/testshop/tree/main/qml) code.
-Variable names should also be in `snake_case` form though it is not required in the `gui` and `qml` portion of the codebase. `class` and `struct` names must always be in `PascalCase` form.
+- `camelCase` is **only** allowed in the [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui) and [`qml`](https://github.com/larteyoh/testshop/tree/main/qml) code.
+- Variable names should always be in `snake_case` form in the [`console`](https://github.com/larteyoh/testshop/tree/main/src/console), [`core`](https://github.com/larteyoh/testshop/tree/main/src/core), and [`daemon`](https://github.com/larteyoh/testshop/tree/main/src/daemon) code, excluding the `gui` code.
+- Class and struct names must **always** be in `PascalCase` form.
 
 ### Naming conventions - files
-File names should be lowercase and file names containing separate words should be separated using
+- File names should be lowercase and file names containing separate words should be separated using
 an underscore `_`.
 
-All `cpp` files should have a header file, with files containing a `main()` function being the **exception** to the rule. Headers do not need their own `cpp` files.
+- All `cpp` files should have a header file, with files containing a `main()` function being the **exception** to the rule. Headers do not need their own `cpp` files.
 
 ## Include order and placement
 
-Place the minimum necessary includes into a header file, as anyone else who uses that header will be forced to `#include` all of them too. In larger projects, this leads towards slower builds, dependency issues, and all sorts of other nastiness.
+- Place the minimum necessary includes into a header file, as anyone else who uses that header will be forced to `#include` all of them too. In larger projects, this leads towards slower builds, dependency issues, and all sorts of other nastiness.
 
-Any includes not used in the header file, but used in the source file should be added to the source file instead.
+- Any includes not used in the header file, but used in the source file should be added to the source file instead.
 
-Use forward declaration when necessary.
+- Use forward declaration when necessary.
 
 _Header files should be included in the particular order (__This won't be enforced though so ignore if you want__):_
 ```
