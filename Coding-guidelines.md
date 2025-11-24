@@ -103,6 +103,7 @@ patch - when a bug is fixed in existing function(s)
 
 **settings changes**:
 - src/core/settings.{cpp,hpp}
+- src/gui/settings_manager.{cpp,hpp}
 - qml/components/SettingsDialog.qml
 
 
