@@ -34,14 +34,14 @@ neroshop/
 ## Naming conventions
 ### Naming conventions - snake_case vs camelCase vs PascalCase
 - `camelCase` is **only** allowed in the [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui) and [`qml`](https://github.com/larteyoh/testshop/tree/main/qml) code.
-- Function and variable names should always be in `snake_case` form in the [`console`](https://github.com/larteyoh/testshop/tree/main/src/console), [`core`](https://github.com/larteyoh/testshop/tree/main/src/core), and [`daemon`](https://github.com/larteyoh/testshop/tree/main/src/daemon) code, excluding the `gui` and `qml` code, which will use camelCase for both functions and variables.
+- Function and variable names should always be in `snake_case` form in the [`console`](https://github.com/larteyoh/testshop/tree/main/src/console), [`core`](https://github.com/larteyoh/testshop/tree/main/src/core), and [`daemon`](https://github.com/larteyoh/testshop/tree/main/src/daemon) code, excluding the `gui` and `qml` code, which will use `camelCase` for both functions and variables.
 - Class, struct, and enum names must **always** be in `PascalCase` form.
 
 ### Naming conventions - files
-- File names should be lowercase and file names containing separate words should be separated using
+- File names should be `lowercase` and file names containing separate words should be separated using
 an underscore `_`.
 
-- All `cpp` files should have a header file, with files containing a `main()` function being the **exception** to the rule. Headers do not need their own `cpp` files.
+- All `cpp` files should have a header file, with files containing a `int main()` function being the **exception** to the rule. Headers do not need their own `cpp` files.
 
 ## Include order and placement
 
@@ -117,4 +117,4 @@ Pretty much all configuration parameters (e.g. macros, constants, etc.) are defi
 ## Reminder
 Files from `console`, `daemon`, and `gui` can all depend on files from `core` but `core` must never depend on either of them.
 
-Most importantly, `core` MUST NOT depend on `Qt` as it is intended to be solely used within the user interface code (`gui`) and the GUI library can be replaced at anytime.
+Most importantly, `core` MUST NOT depend on `Qt` as Qt is intended to be solely used within the user interface code (`gui`) and the GUI library can be replaced at anytime.
