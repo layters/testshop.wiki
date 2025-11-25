@@ -34,8 +34,8 @@ neroshop/
 ## Naming conventions
 ### Naming conventions - snake_case vs camelCase vs PascalCase
 - `camelCase` is **only** allowed in the [`gui`](https://github.com/larteyoh/testshop/tree/main/src/gui) and [`qml`](https://github.com/larteyoh/testshop/tree/main/qml) code.
-- Variable names should always be in `snake_case` form in the [`console`](https://github.com/larteyoh/testshop/tree/main/src/console), [`core`](https://github.com/larteyoh/testshop/tree/main/src/core), and [`daemon`](https://github.com/larteyoh/testshop/tree/main/src/daemon) code, excluding the `gui` code.
-- Class and struct names must **always** be in `PascalCase` form.
+- Function and variable names should always be in `snake_case` form in the [`console`](https://github.com/larteyoh/testshop/tree/main/src/console), [`core`](https://github.com/larteyoh/testshop/tree/main/src/core), and [`daemon`](https://github.com/larteyoh/testshop/tree/main/src/daemon) code, excluding the `gui` and `qml` code, which will use camelCase for both functions and variables.
+- Class, struct, and enum names must **always** be in `PascalCase` form.
 
 ### Naming conventions - files
 - File names should be lowercase and file names containing separate words should be separated using
