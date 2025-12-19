@@ -62,9 +62,17 @@ From there, you should receive a response back from the server.
 If you would like to stress test the network locally, you can add your own seednode to `src/neroshop_config.hpp` and re-build the app from source ~or use the existing hard-coded seednodes' private keys which can be found in: `contrib/seednode` if you are unable to build the project from source for any reason~.
 The anonymous network can be manually set with the command: 
 ```bash
-./neroshopd --network=i2p
-# or
-./neroshopd --network=tor
+# Default (9052)
+./neroshopd
+
+# Custom port
+./neroshopd --socks-port 9999
+
+# With network explicit
+./neroshopd --network tor --socks-port 9999
+
+# I2P
+./neroshopd --network i2p
 ```
 After that, you can spawn multiple instances of `neroshopd`. The first instance, of course must be the hardcoded seed node. 
 The GUI will only connect to a random non-hardcoded daemon instance. You may create listings, send messages, and terminate daemon instances. As long as at least one daemon instance has the data stored in its own hash table, the data can be fetched.
