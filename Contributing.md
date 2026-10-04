@@ -159,9 +159,9 @@ sudo rm 'neroshop-console.AppDir/usr/bin/neroshopd' 'neroshop-console.AppDir/usr
 
 Run the following command to copy the required shared libraries to AppDir:
 ```sh
-./linuxdeploy-static-x86_64.AppImage --appdir ./neroshopd.AppDir --desktop-file=../assets/neroshopd.desktop
-./linuxdeploy-static-x86_64.AppImage --appdir ./neroshop.AppDir --desktop-file=../assets/neroshop.desktop
-./linuxdeploy-static-x86_64.AppImage --appdir ./neroshop-console.AppDir --desktop-file=../assets/neroshop-console.desktop
+./linuxdeploy-x86_64.AppImage --appdir ./neroshopd.AppDir --desktop-file=../assets/neroshopd.desktop
+./linuxdeploy-x86_64.AppImage --appdir ./neroshop.AppDir --desktop-file=../assets/neroshop.desktop
+./linuxdeploy-x86_64.AppImage --appdir ./neroshop-console.AppDir --desktop-file=../assets/neroshop-console.desktop
 ```
 
 Finally, we generate an AppImage from the AppDir:
