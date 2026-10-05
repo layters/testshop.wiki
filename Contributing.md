@@ -124,7 +124,7 @@ Another thing: You can also run a public RPC server by combining the `--rpc` and
 ### Prerequisites
 In order to generate AppImage files for use on all Linux distributions, the following is required:
 - [`linuxdeploy`](https://github.com/linuxdeploy/linuxdeploy/releases)
-- [`AppImageKit`](https://github.com/AppImage/AppImageKit/releases)
+- [`AppImageKit`](https://github.com/AppImage/appimagetool/releases/tag/continuous)
 
 
 ### Generating AppImages from native binaries
